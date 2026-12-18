@@ -4,9 +4,12 @@
 // ============================================================
 
 window.PORTFOLIO_CONFIG = {
-  // Substitua pelo seu WhatsApp no formato internacional: país + DDD + número.
-  // Exemplo real: "5511987654321" (55 Brasil, 11 DDD, 987654321 número).
-  whatsappNumber: "5500000000000",
+  // Seu WhatsApp: país + DDD + número, só dígitos. Exemplo: "5511987654321".
+  // Enquanto estiver vazio, os botões de WhatsApp ficam escondidos no site.
+  whatsappNumber: "5562995032492",
+
+  // Seu e-mail de contato. Vazio, também fica escondido.
+  email: "saviocardosoco@gmail.com",
 
   templates: {
     "terapeuta-relacionamentos": {

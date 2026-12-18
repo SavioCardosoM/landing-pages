@@ -2,16 +2,22 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LP Lab — Landing Pages</title>
-  <meta name="description" content="Portfólio de landing pages independentes para profissionais e negócios locais.">
-  <meta property="og:title" content="LP Lab — Landing Pages">
-  <meta property="og:description" content="Interfaces de alta conversão projetadas para marcas profissionais.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Savio Cardoso | Desenvolvimento web</title>
+  <meta name="description" content="Savio Cardoso cria landing pages rápidas e responsivas para profissionais e negócios locais. Veja projetos e modelos.">
+  <meta name="theme-color" content="#111318">
+  <meta property="og:title" content="Savio Cardoso | Desenvolvimento web">
+  <meta property="og:description" content="Landing pages rápidas e responsivas para profissionais e negócios locais.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://saviocardoso.dev/">
+  <meta property="og:image" content="https://saviocardoso.dev/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
   <link rel="stylesheet" href="assets/cookie-consent.css">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -20,243 +26,154 @@
   <script src="assets/cookie-consent.js" defer></script>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="topbar">
-    <div class="container topbar__conteudo">
-      <a class="brand" href="#inicio" aria-label="LP Lab — início">
-        <span class="brand__mark">LP</span>
-        <span class="brand__name"><strong>LP Lab</strong><small>Landing pages</small></span>
+  <!-- ========== TOPO ========== -->
+  <header class="topo">
+    <div class="container topo__conteudo">
+      <a class="logo" href="#inicio">
+        <!-- Tela pequena: só o ícone. Tela maior: a logo completa. -->
+        <picture>
+          <source media="(min-width: 768px)" srcset="assets/img/logo-horizontal-claro.svg" width="278" height="64">
+          <img src="assets/img/logo-icone-claro.svg" alt="Savio Cardoso, desenvolvimento web" width="64" height="64">
+        </picture>
       </a>
-      <nav class="nav" aria-label="Navegação principal">
+      <nav class="menu" aria-label="Principal">
         <a href="#projetos">Projetos</a>
-        <a href="#sobre">Sobre / Serviços</a>
+        <a href="#modelos">Modelos</a>
+        <a class="menu__extra" href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
       </nav>
-      <a class="topbar__status" href="#projetos"><span></span> 6 sistemas ativos</a>
     </div>
   </header>
 
-  <main id="inicio">
-    <section class="hero">
-      <div class="container hero__conteudo">
-        <div class="hero__texto">
-          <p class="terminal"><span>SYS.STATUS</span> / PORTFOLIO ONLINE</p>
-          <h1>Landing pages.<br><em>Construídas para conversão.</em></h1>
-          <p class="hero__descricao">Interfaces independentes, responsivas e orientadas a performance para profissionais que precisam transformar atenção em contato.</p>
-          <div class="hero__acoes">
-            <a class="btn btn--primary" href="#projetos">Explorar sistemas <span>→</span></a>
-            <p class="hero__spec"><strong>6</strong> templates<br><strong>100%</strong> vanilla</p>
-          </div>
-        </div>
+  <main id="conteudo">
 
-        <aside class="system-panel" aria-label="Resumo técnico">
-          <div class="system-panel__head">
-            <span>RUNTIME</span>
-            <span class="system-panel__status">ONLINE</span>
-          </div>
-          <div class="system-panel__grid">
-            <div><span>STACK</span><strong>HTML/CSS/JS</strong></div>
-            <div><span>LAYOUT</span><strong>GRID + FLEX</strong></div>
-            <div><span>OUTPUT</span><strong>RESPONSIVO</strong></div>
-            <div><span>LICENSE</span><strong>DOCUMENTADA</strong></div>
-          </div>
-          <div class="system-panel__graph" aria-hidden="true">
-            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="projects" id="projetos" aria-labelledby="projects-title">
+    <!-- ========== INÍCIO ========== -->
+    <section class="inicio" id="inicio">
       <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="terminal"><span>MODULES</span> / READY TO DEPLOY</p>
-            <h2 id="projects-title">Sistemas disponíveis</h2>
+        <h1 class="inicio__titulo">landing pages construídas para <span class="junto">conversão<span class="cursor" aria-hidden="true"></span></span></h1>
+        <div class="inicio__apoio">
+          <p>Páginas rápidas e responsivas para profissionais e negócios locais que querem transformar visita em contato.</p>
+          <a class="botao" href="#projetos">Ver projetos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJETO DE CLIENTE ==========
+         Quando o site da Nuance estiver no ar, tire o comentário do link "Ver site". -->
+    <section class="projetos" id="projetos">
+      <div class="container">
+        <article class="caso">
+          <div class="caso__telas">
+            <img class="caso__desktop" src="assets/img/nuance-desktop.webp" alt="Página inicial da Nuance no computador, com um tecido café pendurado e um seletor de cores" width="1440" height="900">
+            <img class="caso__celular" src="assets/img/nuance-celular.webp" alt="A mesma página no celular, com barra de navegação inferior" width="780" height="1688">
           </div>
-          <p><span id="template-count">06</span><br>interfaces</p>
+          <div class="caso__texto">
+            <div>
+              <p class="rotulo">Projeto para cliente</p>
+              <h2 class="titulo">Nuance</h2>
+              <p class="caso__resumo">Loja de moda feminina em Vila Velha, ES.</p>
+              <!-- <a class="link" href="https://saviocardoso.dev/landing-nuance/">Ver site</a> -->
+            </div>
+            <ul class="caso__pontos">
+              <li>A visitante escolhe uma cor e a página inteira acompanha, dos tecidos aos botões.</li>
+              <li>Cada peça abre o WhatsApp com a mensagem pronta e o link da foto.</li>
+              <li>No celular, a navegação desce para o alcance do polegar.</li>
+              <li>Feita com HTML, CSS e JavaScript puros.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== MODELOS ==========
+         Nome, preço e link de compra ficam em assets/config.js -->
+    <section class="modelos" id="modelos">
+      <div class="container">
+        <div class="cabecalho">
+          <h2 class="titulo">Modelos</h2>
+          <p>Seis direções visuais para o mesmo serviço, terapia de relacionamentos. Os nomes e textos são fictícios.</p>
         </div>
 
-        <div class="template-grid">
-          <article class="template-card template-card--featured" data-template="terapeuta-relacionamentos">
-            <a class="template-card__image" href="templates/terapeuta-relacionamentos/index.html" aria-label="Abrir sistema Terapeuta de relacionamentos">
-              <div class="template-preview template-preview--01" aria-hidden="true">
-                <div class="template-preview__chrome"><i></i><i></i><i></i><span>LANDING / 01</span></div>
-                <div class="template-preview__body"><b>HERO</b><span></span><span></span><em>CTA →</em></div>
-              </div>
-              <span class="template-card__index">01</span>
-            </a>
-            <div class="template-card__content">
-              <p>Saúde / Bem-estar</p>
+        <ul class="grade">
+          <li class="modelo" data-template="terapeuta-relacionamentos">
+            <a class="modelo__demo" href="templates/terapeuta-relacionamentos/index.html">
+              <img src="assets/img/modelo-terapeuta-relacionamentos.webp" alt="" width="960" height="600" loading="lazy">
               <h3>Terapeuta de relacionamentos</h3>
-              <div class="template-card__actions">
-                <a class="template-card__demo" href="templates/terapeuta-relacionamentos/index.html">Ver demonstração</a>
-                <a class="template-card__buy" data-action="buy" href="#">Em breve</a>
-                <a class="template-card__custom" data-action="custom" href="#">Quero um site assim</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="template-card" data-template="psicologa-vinculos-editorial">
-            <a class="template-card__image" href="templates/psicologa-vinculos-editorial/index.html" aria-label="Abrir sistema Ana Costa">
-              <div class="template-preview template-preview--02" aria-hidden="true">
-                <div class="template-preview__chrome"><i></i><i></i><i></i><span>EDITORIAL / 02</span></div>
-                <div class="template-preview__body"><b>ESSÊNCIA</b><span></span><span></span><em>LER +</em></div>
-              </div>
-              <span class="template-card__index">02</span>
             </a>
-            <div class="template-card__content">
-              <p>Editorial / Premium</p>
-              <h3>Ana Costa — Vínculos</h3>
-              <div class="template-card__actions">
-                <a class="template-card__demo" href="templates/psicologa-vinculos-editorial/index.html">Ver demonstração</a>
-                <a class="template-card__buy" data-action="buy" href="#">Em breve</a>
-                <a class="template-card__custom" data-action="custom" href="#">Quero um site assim</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="template-card" data-template="terapia-relacoes-elegante">
-            <a class="template-card__image" href="templates/terapia-relacoes-elegante/index.html" aria-label="Abrir sistema Clara Ribeiro">
-              <div class="template-preview template-preview--03" aria-hidden="true">
-                <div class="template-preview__chrome"><i></i><i></i><i></i><span>CLARA / 03</span></div>
-                <div class="template-preview__body"><b>ESCUTA</b><span></span><span></span><em>CONVERSAR</em></div>
-              </div>
-              <span class="template-card__index">03</span>
+            <p>Acolhedor e natural</p>
+          </li>
+          <li class="modelo" data-template="psicologa-vinculos-editorial">
+            <a class="modelo__demo" href="templates/psicologa-vinculos-editorial/index.html">
+              <img src="assets/img/modelo-psicologa-vinculos-editorial.webp" alt="" width="960" height="600" loading="lazy">
+              <h3>Ana Costa</h3>
             </a>
-            <div class="template-card__content">
-              <p>Elegant / Soft</p>
-              <h3>Clara Ribeiro — Terapia</h3>
-              <div class="template-card__actions">
-                <a class="template-card__demo" href="templates/terapia-relacoes-elegante/index.html">Ver demonstração</a>
-                <a class="template-card__buy" data-action="buy" href="#">Em breve</a>
-                <a class="template-card__custom" data-action="custom" href="#">Quero um site assim</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="template-card" data-template="terapeuta-reconexao">
-            <a class="template-card__image" href="templates/terapeuta-reconexao/index.html" aria-label="Abrir sistema Luísa Martins">
-              <div class="template-preview template-preview--04" aria-hidden="true">
-                <div class="template-preview__chrome"><i></i><i></i><i></i><span>RECONEXÃO / 04</span></div>
-                <div class="template-preview__body"><b>SI</b><span></span><span></span><em>INICIAR</em></div>
-              </div>
-              <span class="template-card__index">04</span>
+            <p>Editorial e refinado</p>
+          </li>
+          <li class="modelo" data-template="terapia-relacoes-elegante">
+            <a class="modelo__demo" href="templates/terapia-relacoes-elegante/index.html">
+              <img src="assets/img/modelo-terapia-relacoes-elegante.webp" alt="" width="960" height="600" loading="lazy">
+              <h3>Clara Ribeiro</h3>
             </a>
-            <div class="template-card__content">
-              <p>Humano / Natural</p>
-              <h3>Luísa Martins — Reconexão</h3>
-              <div class="template-card__actions">
-                <a class="template-card__demo" href="templates/terapeuta-reconexao/index.html">Ver demonstração</a>
-                <a class="template-card__buy" data-action="buy" href="#">Em breve</a>
-                <a class="template-card__custom" data-action="custom" href="#">Quero um site assim</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="template-card" data-template="espaco-relacional">
-            <a class="template-card__image" href="templates/espaco-relacional/index.html" aria-label="Abrir sistema Espaço Vínculo">
-              <div class="template-preview template-preview--05" aria-hidden="true">
-                <div class="template-preview__chrome"><i></i><i></i><i></i><span>VÍNCULO / 05</span></div>
-                <div class="template-preview__body"><b>VÍNCULO</b><span></span><span></span><em>VER PROCESSO ↗</em></div>
-              </div>
-              <span class="template-card__index">05</span>
+            <p>Elegante, em vinho e nude</p>
+          </li>
+          <li class="modelo" data-template="terapeuta-reconexao">
+            <a class="modelo__demo" href="templates/terapeuta-reconexao/index.html">
+              <img src="assets/img/modelo-terapeuta-reconexao.webp" alt="" width="960" height="600" loading="lazy">
+              <h3>Luísa Martins</h3>
             </a>
-            <div class="template-card__content">
-              <p>Contemporâneo / Bold</p>
+            <p>Humano, com cores quentes</p>
+          </li>
+          <li class="modelo" data-template="espaco-relacional">
+            <a class="modelo__demo" href="templates/espaco-relacional/index.html">
+              <img src="assets/img/modelo-espaco-relacional.webp" alt="" width="960" height="600" loading="lazy">
               <h3>Espaço Vínculo</h3>
-              <div class="template-card__actions">
-                <a class="template-card__demo" href="templates/espaco-relacional/index.html">Ver demonstração</a>
-                <a class="template-card__buy" data-action="buy" href="#">Em breve</a>
-                <a class="template-card__custom" data-action="custom" href="#">Quero um site assim</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="template-card" data-template="relacoes-conscientes">
-            <a class="template-card__image" href="templates/relacoes-conscientes/index.html" aria-label="Abrir sistema Beatriz Lima">
-              <div class="template-preview template-preview--06" aria-hidden="true">
-                <div class="template-preview__chrome"><i></i><i></i><i></i><span>RELATIONS / 06</span></div>
-                <div class="template-preview__body"><b>CONSCIÊNCIA</b><span></span><span></span><em>AGENDAR</em></div>
-              </div>
-              <span class="template-card__index">06</span>
             </a>
-            <div class="template-card__content">
-              <p>Minimal / Clinical</p>
-              <h3>Beatriz Lima — Relações</h3>
-              <div class="template-card__actions">
-                <a class="template-card__demo" href="templates/relacoes-conscientes/index.html">Ver demonstração</a>
-                <a class="template-card__buy" data-action="buy" href="#">Em breve</a>
-                <a class="template-card__custom" data-action="custom" href="#">Quero um site assim</a>
-              </div>
-            </div>
-          </article>
-        </div>
+            <p>Contemporâneo e urbano</p>
+          </li>
+          <li class="modelo" data-template="relacoes-conscientes">
+            <a class="modelo__demo" href="templates/relacoes-conscientes/index.html">
+              <img src="assets/img/modelo-relacoes-conscientes.webp" alt="" width="960" height="600" loading="lazy">
+              <h3>Beatriz Lima</h3>
+            </a>
+            <p>Minimalista e clínico</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="about-services" id="sobre" aria-labelledby="about-title">
-      <div class="container about-services__conteudo">
-        <div>
-          <p class="terminal"><span>SERVICE.MODE</span> / CUSTOM BUILD</p>
-          <h2 id="about-title">Landing pages que trabalham pelo seu negócio.</h2>
-        </div>
-        <div>
-          <p>Eu crio landing pages personalizadas, rápidas e responsivas, desenvolvidas para apresentar sua oferta com clareza e converter visitantes em contatos. Os projetos podem ser preparados para Google Ads, WhatsApp e rastreamento de conversões.</p>
-          <a class="btn btn--primary about-services__cta" href="#" data-about-whatsapp>Quero uma landing page <span>→</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="license" id="licenciamento" aria-labelledby="license-title">
-      <div class="container license__conteudo">
-        <div>
-          <p class="terminal"><span>TRUST.LAYER</span> / DOCUMENTED RIGHTS</p>
-          <h2 id="license-title">Licenças claras. Uso transparente.</h2>
-        </div>
-        <div class="license__grid">
-          <article>
-            <span>01</span>
-            <h3>Código</h3>
-            <p>MIT License para HTML, CSS e JavaScript.</p>
-            <a href="LICENSE.md">Ver licença <span>↗</span></a>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Dados fictícios</h3>
-            <p>Conteúdo demonstrativo dedicado ao uso público.</p>
-            <a href="DATA_LICENSE.md">Ver licença <span>↗</span></a>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Ativos visuais</h3>
-            <p>Origem e direitos de terceiros documentados.</p>
-            <a href="ASSET_LICENSES.md">Ver ativos <span>↗</span></a>
-          </article>
+    <!-- ========== SOBRE ========== -->
+    <section class="sobre" id="sobre">
+      <div class="container sobre__grade">
+        <h2 class="titulo">Landing pages que trabalham pelo seu negócio</h2>
+        <div class="sobre__texto">
+          <p>Eu sou o Savio Cardoso, estudante de Ciência da Computação e desenvolvedor web. Crio landing pages personalizadas para apresentar a sua oferta com clareza e levar o visitante até o contato.</p>
+          <p>Os projetos podem ser preparados para Google Ads, WhatsApp e rastreamento de conversões.</p>
+          <p class="sobre__licencas">O código dos modelos é aberto: <a class="link" href="LICENSE.md">licença do código</a>, <a class="link" href="DATA_LICENSE.md">dados fictícios</a> e <a class="link" href="ASSET_LICENSES.md">imagens</a>.</p>
         </div>
       </div>
     </section>
   </main>
 
-  <section class="contact-bar" aria-label="Dados de contato">
-    <div class="container contact-bar__conteudo">
-      <div>
-        <p>Contato profissional</p>
-        <h2>Seu próximo projeto começa por uma conversa.</h2>
-      </div>
-      <div class="contact-bar__dados">
-        <a href="mailto:contato@seudominio.com.br">contato@seudominio.com.br</a>
-        <a href="#" data-contact-whatsapp>WhatsApp</a>
-        <span>Atendimento em todo o Brasil</span>
-      </div>
+  <!-- ========== CONTATO ==========
+       WhatsApp e e-mail vêm de assets/config.js e só aparecem quando preenchidos. -->
+  <section class="contato" id="contato">
+    <div class="container contato__grade">
+      <h2 class="contato__titulo">seu próximo projeto começa por uma <span class="junto">conversa<span class="cursor cursor--claro" aria-hidden="true"></span></span></h2>
+      <ul class="contato__canais">
+        <li><a data-whatsapp="Olá! Vi seu portfólio e quero conversar sobre uma landing page." hidden>WhatsApp</a></li>
+        <li><a data-email hidden></a></li>
+        <li><a href="https://github.com/SavioCardosoM" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
     </div>
   </section>
 
-  <footer class="portfolio-footer">
-    <div class="container portfolio-footer__conteudo">
-      <p>LP LAB <span>//</span> 2026</p>
-      <p>Interfaces independentes • Dados demonstrativos • Uso sob licença</p>
-      <p><a href="privacidade.html">Privacidade</a> • <a href="termos.html">Termos</a> • <button type="button" class="footer-cookie-button" data-open-cookie-settings>Cookies</button></p>
+  <footer class="rodape">
+    <div class="container rodape__conteudo">
+      <img src="assets/img/logo-icone-claro.svg" alt="" width="40" height="40">
+      <p>© 2026 Savio Cardoso</p>
+      <p class="rodape__links"><a href="privacidade.html">Privacidade</a> <a href="termos.html">Termos</a> <button type="button" data-open-cookie-settings>Cookies</button></p>
     </div>
   </footer>
 </body>

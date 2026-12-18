@@ -1,55 +1,58 @@
-// Atualiza preço, checkout e WhatsApp dos cards usando assets/config.js.
+// Preenche contatos e botões dos modelos usando assets/config.js.
 (function () {
   "use strict";
 
   const config = window.PORTFOLIO_CONFIG;
   if (!config) return;
 
-  document.querySelectorAll(".template-card[data-template]").forEach((card) => {
-    const key = card.dataset.template;
-    const template = config.templates[key];
-    if (!template) return;
+  function linkWhatsapp(mensagem) {
+    return `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(mensagem)}`;
+  }
 
-    const buyButton = card.querySelector("[data-action='buy']");
-    const customButton = card.querySelector("[data-action='custom']");
+  // Cada link de WhatsApp guarda a própria mensagem em data-whatsapp.
+  // Sem número no config.js, o link continua escondido em vez de abrir errado.
+  if (config.whatsappNumber) {
+    document.querySelectorAll("[data-whatsapp]").forEach((link) => {
+      link.href = linkWhatsapp(link.dataset.whatsapp);
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.hidden = false;
+    });
+  }
 
-    if (buyButton) {
-      buyButton.textContent = template.checkout && template.checkout !== "#"
-        ? `Comprar template – ${template.price}`
-        : "Em breve";
+  if (config.email) {
+    document.querySelectorAll("[data-email]").forEach((link) => {
+      link.href = `mailto:${config.email}`;
+      link.textContent = config.email;
+      link.hidden = false;
+    });
+  }
 
-      if (!template.checkout || template.checkout === "#") {
-        buyButton.setAttribute("aria-disabled", "true");
-        buyButton.removeAttribute("href");
-        buyButton.classList.add("is-disabled");
-      } else {
-        buyButton.href = template.checkout;
-        buyButton.target = "_blank";
-        buyButton.rel = "noopener noreferrer";
-      }
+  function criarLink(texto, href) {
+    const link = document.createElement("a");
+    link.className = "link";
+    link.textContent = texto;
+    link.href = href;
+    link.target = "_blank";
+    link.rel = "noopener";
+    return link;
+  }
+
+  document.querySelectorAll(".modelo[data-template]").forEach((card) => {
+    const modelo = config.templates[card.dataset.template];
+    if (!modelo) return;
+
+    const acoes = document.createElement("div");
+    acoes.className = "modelo__acoes";
+
+    // O botão de compra só existe quando há um checkout de verdade
+    if (modelo.checkout && modelo.checkout !== "#") {
+      acoes.append(criarLink(`Comprar por ${modelo.price}`, modelo.checkout));
     }
-
-    if (customButton) {
-      const message = `Olá! Vi o modelo ${template.name} no seu portfólio e quero um site assim para o meu negócio.`;
-      customButton.href = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(message)}`;
-      customButton.target = "_blank";
-      customButton.rel = "noopener noreferrer";
+    if (config.whatsappNumber) {
+      const mensagem = `Olá! Vi o modelo ${modelo.name} no seu portfólio e quero um site assim para o meu negócio.`;
+      acoes.append(criarLink("Quero um site assim", linkWhatsapp(mensagem)));
     }
+    if (acoes.children.length) card.append(acoes);
   });
-
-  const aboutButton = document.querySelector("[data-about-whatsapp]");
-  if (aboutButton) {
-    const message = "Olá! Vi seu portfólio e quero uma landing page personalizada para o meu negócio.";
-    aboutButton.href = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(message)}`;
-    aboutButton.target = "_blank";
-    aboutButton.rel = "noopener noreferrer";
-  }
-
-  const contactButton = document.querySelector("[data-contact-whatsapp]");
-  if (contactButton) {
-    const message = "Olá! Gostaria de conversar sobre uma landing page personalizada.";
-    contactButton.href = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(message)}`;
-    contactButton.target = "_blank";
-    contactButton.rel = "noopener noreferrer";
-  }
 })();

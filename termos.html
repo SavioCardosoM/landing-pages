@@ -3,27 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Termos de Uso | LP Lab</title>
-  <meta name="description" content="Termos de uso do portfólio Landing Page Lab.">
+  <title>Termos de Uso | Savio Cardoso</title>
+  <meta name="description" content="Termos de uso do portfólio portfólio de Savio Cardoso.">
   <meta name="robots" content="index,follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
   <link rel="stylesheet" href="assets/legal.css">
   <link rel="stylesheet" href="assets/cookie-consent.css">
   <script src="assets/config.js" defer></script>
+  <script src="assets/gallery.js" defer></script>
   <script src="assets/cookie-consent.js" defer></script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar__conteudo">
-      <a class="brand" href="index.html" aria-label="LP Lab — início"><span class="brand__mark">LP</span><span class="brand__name"><strong>LP Lab</strong><small>Landing pages</small></span></a>
-      <a class="topbar__status" href="index.html"><span></span> Voltar ao portfólio</a>
+  <header class="topo">
+    <div class="container topo__conteudo">
+      <a class="logo" href="index.html">
+        <picture>
+          <source media="(min-width: 768px)" srcset="assets/img/logo-horizontal-claro.svg" width="278" height="64">
+          <img src="assets/img/logo-icone-claro.svg" alt="Savio Cardoso, desenvolvimento web" width="64" height="64">
+        </picture>
+      </a>
+      <nav class="menu" aria-label="Principal"><a href="index.html">Voltar ao portfólio</a></nav>
     </div>
   </header>
 
   <main class="legal-page">
     <div class="container legal-page__conteudo">
-      <p class="terminal"><span>LEGAL</span> / TERMOS DE USO</p>
       <h1>Termos de Uso</h1>
       <p class="legal-page__updated">Última atualização: 19 de novembro de 2026</p>
 
@@ -74,7 +82,7 @@
 
       <section>
         <h2>10. Contato</h2>
-        <p>Dúvidas podem ser enviadas para <strong>contato@seudominio.com.br</strong>.</p>
+        <p>Dúvidas podem ser enviadas por: <a class="link" data-email hidden></a> <a class="link" href="https://github.com/SavioCardosoM" target="_blank" rel="noopener">github.com/SavioCardosoM</a></p>
       </section>
 
       <a class="legal-button" href="index.html">Voltar ao portfólio</a>

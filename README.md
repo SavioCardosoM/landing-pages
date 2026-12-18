@@ -1,4 +1,4 @@
-# Landing Page Lab
+# Savio Cardoso: portfólio
 
 Portfólio de templates de landing pages desenvolvido em HTML, CSS e JavaScript puro. O projeto demonstra modelos independentes para profissionais e negócios locais, com foco em apresentação profissional, responsividade, SEO, conversão e reutilização em trabalhos freelance.
 
@@ -8,7 +8,7 @@ A página principal funciona como uma galeria técnica dos templates disponívei
 
 ## Visão geral
 
-O Landing Page Lab reúne layouts distintos para o mesmo nicho de terapeuta de relacionamentos:
+O portfólio reúne um projeto para cliente, a loja **Nuance**, e layouts distintos para o mesmo nicho de terapeuta de relacionamentos:
 
 1. **Terapeuta de relacionamentos** — visual acolhedor e natural.
 2. **Ana Costa — Vínculos** — composição editorial e refinada.
@@ -17,7 +17,7 @@ O Landing Page Lab reúne layouts distintos para o mesmo nicho de terapeuta de r
 5. **Espaço Vínculo** — direção contemporânea e urbana.
 6. **Beatriz Lima — Relações** — visual minimalista e clínico.
 
-A galeria principal está em `index.html`. Os templates ficam dentro da pasta `templates/` e podem ser visualizados isoladamente.
+A página principal está em `index.html`. Os templates ficam dentro da pasta `templates/` e podem ser visualizados isoladamente.
 
 ## Tecnologias
 
@@ -27,7 +27,7 @@ A galeria principal está em `index.html`. Os templates ficam dentro da pasta `t
 - Google Fonts
 - SVG inline
 - Imagens locais em formato WebP
-- GitHub Pages para publicação estática
+- GitHub Pages para publicação, em https://saviocardoso.dev
 
 O projeto não utiliza framework, processador CSS, jQuery, Tailwind, Bootstrap ou etapa de build.
 
@@ -37,7 +37,10 @@ O projeto não utiliza framework, processador CSS, jQuery, Tailwind, Bootstrap o
 landing-pages/
 ├── index.html
 ├── assets/
-│   └── style.css
+│   ├── config.js        # WhatsApp, e-mail, preços e links de compra
+│   ├── gallery.js
+│   ├── style.css
+│   └── img/
 ├── templates/
 │   ├── terapeuta-relacionamentos/
 │   │   ├── img/
