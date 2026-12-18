@@ -27,7 +27,7 @@
   const assetsUrl = new URL("./", document.currentScript.src);
   const cookieCss = document.createElement("link");
   cookieCss.rel = "stylesheet";
-  cookieCss.href = new URL("cookie-consent.css", assetsUrl).href;
+  cookieCss.href = new URL("cookie-consent.css?v=2", assetsUrl).href;
   document.head.appendChild(cookieCss);
 
   const footer = document.querySelector("footer");
@@ -39,7 +39,7 @@
   }
 
   const cookieScript = document.createElement("script");
-  cookieScript.src = new URL("cookie-consent.js", assetsUrl).href;
+  cookieScript.src = new URL("cookie-consent.js?v=2", assetsUrl).href;
   cookieScript.defer = true;
   document.body.appendChild(cookieScript);
 })();
