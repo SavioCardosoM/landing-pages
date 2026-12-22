@@ -36,6 +36,8 @@ O projeto não utiliza framework, processador CSS, jQuery, Tailwind, Bootstrap o
 ```text
 landing-pages/
 ├── index.html
+├── orcamento/
+│   └── index.html       # formulário de orçamento, envia pelo WhatsApp
 ├── assets/
 │   ├── config.js        # WhatsApp, e-mail, preços e links de compra
 │   ├── gallery.js

@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Savio Cardoso | Desenvolvimento web</title>
-  <meta name="description" content="Savio Cardoso cria landing pages rápidas e responsivas para profissionais e negócios locais. Veja projetos e modelos.">
+  <meta name="description" content="Savio Cardoso cria landing pages e sites rápidos e responsivos para profissionais e negócios locais. Veja projetos, preços e peça um orçamento.">
   <meta name="theme-color" content="#111318">
   <meta property="og:title" content="Savio Cardoso | Desenvolvimento web">
-  <meta property="og:description" content="Landing pages rápidas e responsivas para profissionais e negócios locais.">
+  <meta property="og:description" content="Landing pages e sites rápidos e responsivos para profissionais e negócios locais.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://saviocardoso.dev/">
@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <!-- Ao mudar um CSS ou JS, aumente o ?v= para o navegador não usar a versão antiga -->
-  <link rel="stylesheet" href="assets/style.css?v=2">
+  <link rel="stylesheet" href="assets/style.css?v=3">
   <link rel="stylesheet" href="assets/cookie-consent.css?v=2">
   <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
   <script src="assets/config.js?v=2" defer></script>
@@ -41,7 +41,8 @@
       </a>
       <nav class="menu" aria-label="Principal">
         <a href="#projetos">Projetos</a>
-        <a href="#modelos">Modelos</a>
+        <a href="#servicos">Serviços</a>
+        <a class="menu__largo" href="#modelos">Modelos</a>
         <a class="menu__extra" href="#sobre">Sobre</a>
         <a href="#contato">Contato</a>
       </nav>
@@ -55,8 +56,11 @@
       <div class="container">
         <h1 class="inicio__titulo">landing pages construídas para <span class="junto">conversão<span class="cursor" aria-hidden="true"></span></span></h1>
         <div class="inicio__apoio">
-          <p>Páginas rápidas e responsivas para profissionais e negócios locais que querem transformar visita em contato.</p>
-          <a class="botao" href="#projetos">Ver projetos</a>
+          <p>Landing pages e sites rápidos e responsivos para profissionais e negócios locais que querem transformar visita em contato.</p>
+          <div class="inicio__acoes">
+            <a class="botao" href="orcamento/">Pedir orçamento</a>
+            <a class="link link--claro" href="#projetos">Ver projetos</a>
+          </div>
         </div>
       </div>
     </section>
@@ -74,7 +78,7 @@
               <p class="rotulo">Projeto para cliente</p>
               <h2 class="titulo">Nuance</h2>
               <p class="caso__resumo">Loja de moda feminina em Vila Velha, ES.</p>
-              <a class="link" href="https://saviocardosom.github.io/landing-nuance/" target="_blank" rel="noopener">Ver site</a>
+              <a class="link" href="https://uzenuance.com.br/" target="_blank" rel="noopener">Ver site</a>
             </div>
             <ul class="caso__pontos">
               <li>A visitante escolhe uma cor e a página inteira acompanha, dos tecidos aos botões.</li>
@@ -87,13 +91,47 @@
       </div>
     </section>
 
+    <!-- ========== SERVIÇOS ==========
+         Ao mudar um preço aqui, confira também as faixas de valor em orcamento/index.html -->
+    <section class="servicos" id="servicos">
+      <div class="container">
+        <h2 class="titulo">Serviços</h2>
+        <div class="servicos__grade">
+          <article class="servico">
+            <h3>Landing page</h3>
+            <p class="servico__preco">R$ 500</p>
+            <p>Uma página só, focada em fazer o visitante te chamar. Boa para anúncios, promoções e profissionais autônomos.</p>
+            <ul class="lista">
+              <li>Visual com a cara da sua marca</li>
+              <li>Adaptada para celular</li>
+              <li>Botão direto para o seu WhatsApp</li>
+            </ul>
+          </article>
+          <article class="servico">
+            <h3>Site completo</h3>
+            <p class="servico__preco"><span>a partir de</span> R$ 1.000</p>
+            <p>Várias páginas para apresentar a empresa inteira: início, sobre, serviços e contato. O valor varia conforme o projeto.</p>
+            <ul class="lista">
+              <li>Tudo o que a landing page tem</li>
+              <li>Uma página para cada assunto</li>
+              <li>Mais conteúdo para ser encontrado no Google</li>
+            </ul>
+          </article>
+        </div>
+        <div class="servicos__rodape">
+          <p>Domínio e hospedagem são pagos à parte e ficam no seu nome.</p>
+          <a class="botao botao--no-claro" href="orcamento/">Pedir orçamento</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ========== MODELOS ==========
          Nome, preço e link de compra ficam em assets/config.js -->
     <section class="modelos" id="modelos">
       <div class="container">
         <div class="cabecalho">
           <h2 class="titulo">Modelos</h2>
-          <p>Seis direções visuais para o mesmo serviço, terapia de relacionamentos. Os nomes e textos são fictícios.</p>
+          <p>Seis visuais diferentes para o mesmo serviço, com nomes e textos fictícios. O exemplo é de terapia, mas o visual se adapta a qualquer negócio.</p>
         </div>
 
         <ul class="grade">
@@ -146,9 +184,9 @@
     <!-- ========== SOBRE ========== -->
     <section class="sobre" id="sobre">
       <div class="container sobre__grade">
-        <h2 class="titulo">Landing pages que trabalham pelo seu negócio</h2>
+        <h2 class="titulo">Páginas que trabalham pelo seu negócio</h2>
         <div class="sobre__texto">
-          <p>Eu sou o Savio Cardoso, estudante de Ciência da Computação e desenvolvedor web. Crio landing pages personalizadas para apresentar a sua oferta com clareza e levar o visitante até o contato.</p>
+          <p>Eu sou o Savio Cardoso, estudante de Ciência da Computação e desenvolvedor web. Crio landing pages e sites personalizados para apresentar a sua oferta com clareza e levar o visitante até o contato.</p>
           <p>Os projetos podem ser preparados para Google Ads, WhatsApp e rastreamento de conversões.</p>
           <p class="sobre__licencas">O código dos modelos é aberto: <a class="link" href="LICENSE.md">licença do código</a>, <a class="link" href="DATA_LICENSE.md">dados fictícios</a> e <a class="link" href="ASSET_LICENSES.md">imagens</a>.</p>
         </div>
@@ -162,7 +200,8 @@
     <div class="container contato__grade">
       <h2 class="contato__titulo">seu próximo projeto começa por uma <span class="junto">conversa<span class="cursor cursor--claro" aria-hidden="true"></span></span></h2>
       <ul class="contato__canais">
-        <li><a data-whatsapp="Olá! Vi seu portfólio e quero conversar sobre uma landing page." hidden>WhatsApp</a></li>
+        <li><a href="orcamento/">Pedir orçamento</a></li>
+        <li><a data-whatsapp="Olá! Vi seu portfólio e quero conversar sobre um site." hidden>WhatsApp</a></li>
         <li><a data-email hidden></a></li>
         <li><a href="https://github.com/SavioCardosoM" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
