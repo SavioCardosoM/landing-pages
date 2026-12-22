@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Alvorada | Exemplo de site para dentista</title>
+<meta name="description" content="Exemplo de site para clínica odontológica: o paciente toca no dente que incomoda e agenda a avaliação.">
+<link rel="icon" href="../../assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/exemplo.css?v=1">
+<style>
+:root{--agua:#d5f0ee;--mar:#0b5c63;--coral:#ff7d66;--txt:#234a4e;--branco:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--agua);color:var(--txt);font:400 17px/1.6 "Figtree",Arial,sans-serif}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3,.nome{font-family:"Gabarito",Arial,sans-serif;color:var(--mar);line-height:1.08;letter-spacing:-.02em}
+.c{max-width:1120px;margin:auto;padding-inline:20px}
+:focus-visible{outline:3px solid var(--mar);outline-offset:3px;border-radius:8px}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px}
+.nome{font-size:1.4rem;font-weight:700}
+.hero{display:grid;gap:22px;justify-items:center;text-align:center;padding-block:14px 0}
+h1{font-size:clamp(2.4rem,8vw,4.7rem);font-weight:700;max-width:13ch;text-wrap:balance}
+.hero>p{max-width:33rem;font-size:1.1rem}
+.boca{width:min(100%,640px);margin-top:4px}
+.dente{fill:#fff;stroke:#9ccfcd;stroke-width:2;cursor:pointer;transition:fill .15s}
+.dente:hover{fill:#ffe1da}
+.dente[aria-pressed=true]{fill:var(--coral);stroke:#d9543c}
+.dente:focus-visible{outline:none;stroke:var(--mar);stroke-width:5}
+.boca text{font:600 19px "Figtree",Arial,sans-serif;fill:var(--mar);text-anchor:middle}
+.ficha{width:min(100%,640px);margin-bottom:-90px;padding:26px;border-radius:28px;background:var(--branco);text-align:left;position:relative}
+.ficha h2{font-size:1.45rem}
+.sint{display:flex;flex-wrap:wrap;gap:10px;margin-block:16px}
+.sint label{position:relative;cursor:pointer}
+.sint input{position:absolute;opacity:0;inset:0}
+.sint span{display:block;padding:10px 18px;border-radius:99px;background:var(--agua);color:var(--mar);font-weight:600}
+.sint input:checked+span{background:var(--mar);color:#fff}
+.sint input:focus-visible+span{outline:3px solid var(--mar);outline-offset:3px}
+.btn{width:100%;padding:17px;border:0;border-radius:99px;background:var(--coral);color:#3a0f06;font:600 1.1rem/1.2 "Figtree",sans-serif;cursor:pointer}
+.btn:hover{background:#ff9783}
+.ficha small{display:block;margin-top:12px;text-align:center;font-size:.92rem}
+.trat{background:var(--branco);padding-block:150px 72px}
+.trat h2,.medo h2{font-size:clamp(1.9rem,5.5vw,3.1rem);max-width:17ch}
+.trat ul{display:grid;gap:34px;margin-top:34px}
+.trat h3{font-size:1.3rem;margin-bottom:6px}
+.medo .c{display:grid;gap:26px;padding-block:72px}
+.medo p+p{margin-top:14px}
+footer{background:var(--mar);color:#fff}footer .c{display:flex;flex-wrap:wrap;gap:6px 28px;padding-block:26px}
+@media(max-width:759px){.boca{width:calc(100% + 36px);margin-inline:-18px}.boca text{font-size:28px}}
+@media(min-width:760px){.trat ul{grid-template-columns:repeat(3,1fr);gap:44px}.medo .c{grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}}
+</style>
+</head>
+<body>
+<header class="c topo"><span class="nome">Clínica Alvorada</span><span>Jardim América, Goiânia</span></header>
+<main>
+<section class="c hero">
+  <h1>Onde está incomodando?</h1><p>Toque no dente. A gente já recebe o seu caso anotado e reserva o tempo certo para a avaliação.</p>
+  <svg class="boca" viewBox="0 0 640 404" role="group" aria-label="Mapa dos dentes"><g id="dentes"></g><text x="320" y="168">Arcada de cima</text><text x="320" y="248">Arcada de baixo</text></svg>
+  <form class="ficha" id="ficha"><h2 id="qual" aria-live="polite">Nenhum dente marcado</h2>
+    <div class="sint" role="radiogroup" aria-label="O que você sente">
+      <label><input type="radio" name="s" value="dor" checked><span>Dor</span></label><label><input type="radio" name="s" value="sensibilidade"><span>Sensibilidade</span></label><label><input type="radio" name="s" value="dente quebrado"><span>Quebrou</span></label><label><input type="radio" name="s" value="quero melhorar a aparência"><span>Aparência</span></label></div>
+    <button class="btn">Agendar avaliação</button><small>Resposta em horário comercial. Dor forte? Avise na mensagem.</small></form>
+</section>
+<section class="trat"><div class="c"><h2>O que a gente mais faz por aqui</h2><ul>
+  <li><h3>Limpeza e prevenção</h3><p>Consulta de 40 minutos, com orientação para cuidar em casa.</p></li>
+  <li><h3>Canal e restauração</h3><p>Anestesia com calma e explicação de cada etapa antes de começar.</p></li>
+  <li><h3>Aparelho e alinhadores</h3><p>Plano com duração prevista e valor fechado antes de iniciar.</p></li></ul></div></section>
+<section class="medo"><div class="c"><h2>Tem medo de dentista? Conta para nós.</h2><div><p>Você combina um sinal com a dentista e ela para na hora em que você pedir.</p><p>Se preferir, a primeira visita é só para conversar e conhecer a sala.</p></div></div></section>
+</main>
+<footer><div class="c"><span>Dra. Lívia Prado, CRO-GO 00000 (fictício)</span><span>Segunda a sexta, 8h às 19h. Sábado, 8h às 12h</span></div></footer>
+<script>
+const NS='http://www.w3.org/2000/svg',g=document.getElementById('dentes'),nomes=['incisivo','incisivo lateral','canino','pré-molar','pré-molar','molar','molar'],marc=new Set();
+const A=265,B=150,arcos=[0];for(let i=1;i<=400;i++){const t=Math.PI*(i-.5)/400;arcos.push(arcos[i-1]+Math.hypot(A*Math.sin(t),B*Math.cos(t))*Math.PI/400)}
+const LARG=[42,38,38,42,42,50,50],GRUPO=[...LARG].reverse().concat(LARG),SOMA=GRUPO.reduce((a,b)=>a+b);
+const angulo=k=>{const alvo=arcos[400]*(GRUPO.slice(0,k).reduce((a,b)=>a+b,0)+GRUPO[k]/2)/SOMA;return Math.PI*arcos.findIndex(v=>v>=alvo)/400};
+[['cima',-1],['baixo',1]].forEach(([arc,s])=>{for(let k=0;k<14;k++){
+  const a=angulo(k),pos=Math.abs(k-6.5)-.5,x=320-A*Math.cos(a),y=(s<0?186:214)+s*B*Math.sin(a),w=LARG[pos]-3,h=pos>4?46:pos>2?42:52;
+  const r=document.createElementNS(NS,'rect'),rot=(Math.atan2(B*Math.cos(a),A*Math.sin(a))*180/Math.PI)*(s<0?-1:1);
+  Object.entries({x:x-w/2,y:y-h/2,width:w,height:h,rx:15,transform:`rotate(${rot} ${x} ${y})`,class:'dente',tabindex:0,role:'button','aria-pressed':false,'aria-label':`${nomes[pos]} de ${arc}, lado ${k<7?'direito':'esquerdo'}`}).forEach(([n,v])=>r.setAttribute(n,v));
+  const t=()=>{const on=r.getAttribute('aria-pressed')!=='true',n=r.getAttribute('aria-label');r.setAttribute('aria-pressed',on);on?marc.add(n):marc.delete(n);
+    const l=[...marc];document.getElementById('qual').textContent=!l.length?'Nenhum dente marcado':l.length===1?l[0][0].toUpperCase()+l[0].slice(1):l.length+' dentes marcados'};
+  r.addEventListener('click',t);r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}});g.append(r)}});
+document.getElementById('ficha').addEventListener('submit',e=>{e.preventDefault();enviarExemplo(`Olá! Quero agendar uma avaliação.\nOnde: ${[...marc].join('; ')||'não sei dizer'}\nO que sinto: ${new FormData(e.target).get('s')}`)});
+</script>
+<script src="../../assets/exemplo.js?v=1"></script>
+</body>
+</html>

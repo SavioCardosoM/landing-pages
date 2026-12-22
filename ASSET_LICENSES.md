@@ -1,20 +1,11 @@
 # Licenças de ativos visuais
 
-## Fotografias
+## Imagens
 
-As fotografias usadas nas prévias foram obtidas da Unsplash e possuem nomes de
-arquivo locais para facilitar a demonstração. Antes da entrega comercial, valide
-cada imagem no perfil do fotógrafo e confirme se a licença e os requisitos de
-uso continuam adequados ao projeto.
-
-### Fonte usada
-
-- `https://unsplash.com/` — banco de imagens utilizado como fonte inicial.
-- Fotografias do perfil: Unsplash photo ID `1544005313-94ddf0286df2`.
-- Fotografias de atendimento: Unsplash photo ID `1551836022-d5d88e9218df`.
-
-Os direitos das fotografias permanecem com seus respectivos autores e não são
-transferidos pela licença MIT deste repositório.
+- As ilustrações das páginas em `exemplos/` são desenhos próprios, feitos em SVG e CSS.
+- As telas em `assets/img/exemplo-*.webp` são capturas dessas páginas.
+- As telas da Nuance em `assets/img/nuance-*.webp` mostram um projeto de cliente e
+  não podem ser reutilizadas.
 
 ## Fontes
 

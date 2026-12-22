@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbearia Tesoura 9 | Exemplo de site para barbearia</title>
+<meta name="description" content="Exemplo de site para barbearia: o cliente escolhe serviço, dia e horário e confirma pelo WhatsApp.">
+<link rel="icon" href="../../assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/exemplo.css?v=1">
+<style>
+:root{--verde:#0f3d33;--verde2:#175346;--menta:#bfe3d0;--tomate:#e5432d;--branco:#f7fbf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--verde);color:var(--branco);font:400 17px/1.55 "Work Sans",Arial,sans-serif}
+h1,h2,h3,p,ul,fieldset{margin:0;padding:0;border:0}ul{list-style:none}
+h1,h2,.nome{font-family:"Bungee",Impact,sans-serif;font-weight:400;line-height:1}
+.c{max-width:1140px;margin:auto;padding-inline:20px}
+:focus-visible{outline:3px solid var(--branco);outline-offset:3px}
+.poste{height:22px;background:repeating-linear-gradient(120deg,var(--tomate) 0 26px,var(--branco) 26px 52px,#2f6fb0 52px 78px,var(--branco) 78px 104px);background-size:120.09px 100%;animation:gira 7s linear infinite}
+@keyframes gira{to{background-position:120.09px 0}}
+.palco{display:grid;gap:34px;padding-block:34px 60px}
+.nome{font-size:1.1rem;color:var(--menta)}
+h1{margin-top:22px;font-size:clamp(2.7rem,12vw,6.2rem);letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--tomate);background:var(--branco);padding-inline:.12em;display:inline-block}
+.palco .sub{max-width:28rem;margin-top:20px;font-size:1.08rem}
+.agenda{background:var(--branco);color:var(--verde);padding:24px;border-radius:6px}
+.agenda legend{padding:0;font-weight:600;margin-bottom:8px}
+.agenda fieldset+fieldset{margin-top:20px}
+.op{position:relative;display:block;cursor:pointer}
+.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.op span{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border:2px solid #b9cfc6;border-radius:4px}
+.op i{font-style:normal;white-space:nowrap}
+.op input:checked+span{border-color:var(--verde);background:var(--verde);color:#fff}
+.op input:focus-visible+span{outline:3px solid var(--tomate);outline-offset:2px}
+.op input:disabled+span{border-style:dashed;color:#6b827a;text-decoration:line-through}
+.lista{display:grid;gap:8px}.dias,.horas{display:grid;gap:8px}.dias{grid-template-columns:repeat(4,1fr)}.horas{grid-template-columns:repeat(3,1fr)}
+.dias span,.horas span{justify-content:center;text-align:center;padding-inline:4px}
+.btn{width:100%;margin-top:22px;padding:18px;border:0;border-radius:4px;background:var(--tomate);color:#fff;font:600 1.12rem/1.2 "Work Sans",sans-serif;cursor:pointer}
+.btn{background:#c93520}.btn:hover{background:var(--verde)}
+.quem{background:var(--menta);color:var(--verde);padding-block:60px}
+.quem h2,.vem h2{font-size:clamp(1.7rem,6vw,3.1rem)}
+.quem ul{display:grid;margin-top:30px}
+.quem li{display:grid;grid-template-columns:auto 1fr;gap:0 18px;align-items:center;padding-block:18px;border-top:2px solid var(--verde)}
+.quem svg{width:72px;height:72px;grid-row:1/3}
+.quem h3{font-size:1.25rem;line-height:1.2;align-self:end}.quem li p{align-self:start}
+.vem{display:grid;gap:18px;padding-block:60px}.vem p+p{margin-top:12px}
+@media(min-width:900px){.palco{grid-template-columns:1.2fr .8fr;gap:60px;align-items:center;padding-block:56px 84px}.quem ul{grid-template-columns:repeat(3,1fr);column-gap:36px}.vem{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.poste{animation:none}}
+</style>
+</head>
+<body>
+<div class="poste" aria-hidden="true"></div>
+<main>
+<section class="c palco">
+  <div><p class="nome">Barbearia Tesoura 9</p><h1>Sem fila. <em>Com hora.</em></h1><p class="sub">Escolha o serviço e o horário. Se atrasar mais de 10 minutos por nossa culpa, a barba sai de graça. Vila Nova, Goiânia.</p></div>
+  <form class="agenda" id="agenda">
+    <fieldset><legend>Serviço</legend><div class="lista">
+      <label class="op"><input type="radio" name="servico" value="Corte" data-p="45" checked><span><b>Corte</b><i>R$ 45</i></span></label>
+      <label class="op"><input type="radio" name="servico" value="Barba" data-p="35"><span><b>Barba com toalha quente</b><i>R$ 35</i></span></label>
+      <label class="op"><input type="radio" name="servico" value="Corte e barba" data-p="70"><span><b>Corte e barba</b><i>R$ 70</i></span></label></div></fieldset>
+    <fieldset><legend>Dia</legend><div class="dias" id="dias"></div></fieldset>
+    <fieldset><legend>Horário</legend><div class="horas" id="horas"></div></fieldset>
+    <button class="btn" id="ok"></button>
+  </form>
+</section>
+<section class="quem"><div class="c"><h2>Quem segura a tesoura</h2><ul>
+  <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#0f3d33"/><path d="M20 30q16-22 32 0v8H20z" fill="#e5432d"/><path d="M22 34h28v10q-14 24-28 0z" fill="#f2c39b"/><path d="M22 44q14 8 28 0-3 18-14 18T22 44z" fill="#5a2a16"/></svg><h3>Nando</h3><p>Degradê e navalhado</p></li>
+  <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#0f3d33"/><path d="M22 28h28v16q-14 24-28 0z" fill="#8a5434"/><path d="M18 32q2-20 18-20t18 20q-8-8-18-8t-18 8z" fill="#111"/></svg><h3>Tião</h3><p>Corte clássico na tesoura</p></li>
+  <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#0f3d33"/><path d="M16 50V32q0-20 20-20t20 20v18z" fill="#2f6fb0"/><path d="M23 28h26v14q-13 22-26 0z" fill="#e2a77c"/></svg><h3>Jô</h3><p>Cachos e crespos</p></li></ul></div></section>
+<section class="c vem"><h2>Terça a sábado, das 9h às 20h</h2><div><p>Rua 200, 45, Vila Nova. Estacionamento na porta para quatro carros.</p><p>Criança a partir de 3 anos é bem-vinda, e o corte infantil custa R$ 35.</p></div></section>
+</main>
+<script>
+const f=document.getElementById('agenda'),D=[['Ter',[1,4]],['Qua',[0,2]],['Qui',[3,4,5]],['Sáb',[0,1,2,4]]],H=['9h','10h30','14h','16h','17h30','19h'];
+document.getElementById('dias').innerHTML=D.map((d,i)=>`<label class="op"><input type="radio" name="dia" value="${d[0]}" data-i="${i}" ${i?'':'checked'}><span>${d[0]}</span></label>`).join('');
+function horas(){const oc=D[+f.querySelector('[name=dia]:checked').dataset.i][1];const p=H.findIndex((_,i)=>!oc.includes(i));
+document.getElementById('horas').innerHTML=H.map((h,i)=>`<label class="op"><input type="radio" name="hora" value="${h}" ${oc.includes(i)?'disabled':''} ${i===p?'checked':''}><span>${h}</span></label>`).join('');rotulo()}
+function rotulo(){const d=new FormData(f);document.getElementById('ok').textContent=`Reservar ${d.get('dia').toLowerCase()}, ${d.get('hora')}`}
+f.addEventListener('change',e=>e.target.name==='dia'?horas():rotulo());
+f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);enviarExemplo(`Fala! Quero reservar:\n${d.get('servico')} (R$ ${f.querySelector('[name=servico]:checked').dataset.p})\n${d.get('dia')}, às ${d.get('hora')}`)});
+horas();
+</script>
+<script src="../../assets/exemplo.js?v=1"></script>
+</body>
+</html>

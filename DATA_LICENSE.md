@@ -1,7 +1,7 @@
 # Licença dos dados demonstrativos
 
-Os nomes profissionais, telefones, CRPs, depoimentos e demais informações usadas
-como exemplo nos templates são **fictícios** e existem apenas para demonstração.
+Os nomes profissionais, registros profissionais, endereços, preços e demais informações usadas
+nas páginas de exemplo são **fictícios** e existem apenas para demonstração.
 
 O texto demonstrativo original deste portfólio pode ser usado, adaptado e
 comercializado sem obrigação de atribuição, desde que os dados fictícios sejam

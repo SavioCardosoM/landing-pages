@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teles & Moura | Exemplo de site para advocacia</title>
+<meta name="description" content="Exemplo de site para escritório de advocacia trabalhista: o visitante escolhe a situação e vê quais documentos separar.">
+<link rel="icon" href="../../assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/exemplo.css?v=1">
+<style>
+:root{--tinta:#152238;--cinza:#4d586b;--marca:#fff07a;--linha:#cfd5df;--fundo:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:400 17px/1.65 "Public Sans",Arial,sans-serif}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}
+h1,h2,.op,.nome{font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.015em}
+.c{max-width:1040px;margin:auto;padding-inline:22px}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+mark{background:linear-gradient(transparent 12%,var(--marca) 12% 88%,transparent 88%);color:inherit;padding-inline:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;padding-block:26px}
+.nome{font-size:1.45rem}.topo span{color:var(--cinza);font-size:.95rem}
+.abre{padding-block:clamp(44px,9vw,104px) clamp(36px,6vw,64px)}
+h1{font-size:clamp(2.35rem,7.2vw,4.9rem);line-height:1.08;max-width:17ch;text-wrap:balance}
+.abre p{max-width:36rem;margin-top:26px;font-size:1.13rem;color:var(--cinza)}
+.sit{display:grid;border-top:1px solid var(--tinta)}
+.sit .ops{display:grid;align-content:start}
+.sit button.op{display:block;width:100%;font-family:"Newsreader",Georgia,serif;padding:17px 0;border:0;border-bottom:1px solid var(--linha);background:none;color:var(--cinza);font-size:1.4rem;line-height:1.25;text-align:left;cursor:pointer}
+.sit button.op:hover{color:var(--tinta)}
+.sit button.op[aria-pressed=true]{color:var(--tinta)}
+.sit button.op[aria-pressed=true] span{background:linear-gradient(transparent 12%,var(--marca) 12% 88%,transparent 88%)}
+.folha{padding-block:28px 40px}
+.folha h2{font-size:1.75rem;line-height:1.2}
+.folha>p{margin-top:12px;color:var(--cinza)}
+.folha h3{margin:24px 0 6px;font-size:1rem}
+.folha li{margin-left:1.2em;padding-block:3px}
+.btn{display:inline-block;margin-top:26px;padding:16px 26px;border:0;background:var(--tinta);color:#fff;font:600 1rem/1.2 "Public Sans",sans-serif;cursor:pointer}
+.btn:hover{background:#2c426b}
+.passos{padding-block:clamp(52px,9vw,96px)}
+.passos h2,.quem h2{font-size:clamp(1.9rem,5vw,3rem);line-height:1.12;max-width:20ch}
+.passos ol{list-style:none;display:grid;gap:26px;margin-top:34px}
+.passos li h3{font-size:1.1rem}.passos li p{color:var(--cinza)}
+.quem{background:#eef1f6}.quem .c{display:grid;gap:26px;padding-block:clamp(48px,8vw,84px)}
+.quem .p+.p{margin-top:16px}
+footer{padding-block:26px;font-size:.92rem;color:var(--cinza)}
+@media(min-width:820px){.sit{grid-template-columns:1fr 1.15fr}.sit .ops{border-right:1px solid var(--linha);padding-right:40px}.folha{padding:34px 0 48px 48px}
+.passos ol{grid-template-columns:repeat(3,1fr);gap:44px}.quem .c{grid-template-columns:1fr 1.15fr;column-gap:64px}}
+</style>
+</head>
+<body>
+<header class="c topo"><span class="nome">Teles & Moura Advocacia</span><span>Direito do trabalho, Goiânia. OAB/GO 00.000 (fictícia)</span></header>
+<main class="c">
+  <section class="abre"><h1>Saiu do emprego e a conta <mark>não parece certa?</mark></h1>
+  <p>Escolha abaixo o que aconteceu. Você vê o que costuma ser analisado e quais papéis separar antes de falar com a gente.</p></section>
+  <section class="sit" aria-label="Escolha a sua situação"><div class="ops" id="ops"></div><div class="folha" id="folha" aria-live="polite"></div></section>
+  <section class="passos"><h2>O que acontece depois que você escreve</h2>
+    <ol><li><h3>Leitura do caso</h3><p>Um dos dois advogados lê o seu relato e pede os documentos que faltarem.</p></li><li><h3>Conversa</h3><p>Por vídeo ou no escritório. Você entende as opções, os riscos e os custos.</p></li><li><h3>Decisão sua</h3><p>Nada começa sem contrato assinado. Se não houver o que fazer, dizemos isso.</p></li></ol></section>
+</main>
+<section class="quem"><div class="c"><h2>Quem vai ler o seu caso</h2><div><p class="p"><b>Marina Teles</b> atende trabalhadores em rescisão e vínculo sem registro.</p><p class="p"><b>Caio Moura</b> cuida de horas extras, adicionais e acidentes de trabalho.</p><p class="p">Atendimento de segunda a sexta, das 9h às 18h, no Setor Oeste.</p></div></div></section>
+<footer class="c">Conteúdo informativo. Cada caso depende de análise individual.</footer>
+<script>
+const S=[
+['Fui demitido sem justa causa','Conferimos se as verbas da rescisão batem com o seu tempo de casa e o seu salário.',['Termo de rescisão','Três últimos holerites','Extrato do FGTS','Carteira de trabalho']],
+['Trabalhei sem registro','Analisamos se a rotina que você tinha pode ser reconhecida como vínculo de emprego.',['Conversas com o chefe ou o RH','Comprovantes de pagamento','Fotos, crachá ou uniforme','Nome de colegas da época']],
+['Fazia hora extra e não recebia','Comparamos a sua jornada real com o que foi pago.',['Cartão ou aplicativo de ponto','Holerites do período','Mensagens fora do horário','Escala de trabalho']],
+['Me machuquei no trabalho','Verificamos o registro do acidente e a situação do seu contrato.',['Atestados e exames','CAT, se foi emitida','Cartas do INSS','Fotos do local']]];
+const ops=document.getElementById('ops'),folha=document.getElementById('folha');
+ops.innerHTML=S.map((s,i)=>`<button class="op" type="button" data-i="${i}"><span>${s[0]}</span></button>`).join('');
+function ver(i){const[t,d,l]=S[i];ops.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+folha.innerHTML=`<h2>${t}</h2><p>${d}</p><h3>Separe, se tiver:</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn" type="button" data-msg="Olá! Minha situação é: ${t.toLowerCase()}. Gostaria de conversar com o escritório.">Contar o meu caso</button>`}
+ops.addEventListener('click',e=>{const b=e.target.closest('button');if(b)ver(+b.dataset.i)});ver(0);
+</script>
+<script src="../../assets/exemplo.js?v=1"></script>
+</body>
+</html>

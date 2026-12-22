@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerrado Solar | Exemplo de site para energia solar</title>
+<meta name="description" content="Exemplo de site para empresa de energia solar: o visitante arrasta o valor da conta de luz e vê uma simulação.">
+<link rel="icon" href="../../assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/exemplo.css?v=1">
+<style>
+:root{--n:.35;--noite:#1b2350;--txt:#1b2350}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--txt);font:400 17px/1.6 "Instrument Sans",Arial,sans-serif}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,.num,.nome{font-family:"Unbounded",Arial,sans-serif;font-weight:400;line-height:1.12;letter-spacing:-.04em}
+.c{max-width:1160px;margin:auto;padding-inline:20px}
+:focus-visible{outline:3px solid var(--noite);outline-offset:4px}
+.ceu{position:relative;overflow:hidden;isolation:isolate;min-height:min(900px,100vh);padding-bottom:210px;background:linear-gradient(#8fc7ff,#ffe3b0 72%)}
+.ceu::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(#ffb0c4,#ffcf9c 70%);opacity:calc(1 - var(--n))}
+.sol{position:absolute;z-index:-1;left:calc(50% + (var(--n) - .3)*46%);bottom:calc(60px + var(--n)*62%);width:clamp(120px,19vw,230px);aspect-ratio:1;border-radius:50%;background:#ffcf33;box-shadow:0 0 0 26px rgb(255 214 80/.35),0 0 0 62px rgb(255 224 120/.22);translate:-50% 50%}
+.casa{position:absolute;inset:auto 0 0;width:100%;height:210px;display:block}
+.topo{display:flex;justify-content:space-between;gap:16px;padding-block:24px;font-weight:600}
+.nome{font-size:1.05rem;font-weight:600}
+.hero{display:grid;gap:26px;padding-top:16px}
+h1{font-size:clamp(1.95rem,6.3vw,4.1rem);max-width:15ch;text-wrap:balance}
+.sim{background:rgb(255 255 255/.93);border-radius:20px;padding:24px;max-width:480px}
+.sim label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:600}
+.sim output{font:600 1.35rem/1 "Unbounded",sans-serif;letter-spacing:-.04em;white-space:nowrap}
+input[type=range]{width:100%;height:44px;margin:6px 0 10px;accent-color:#e07800;cursor:pointer}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
+.res dt{font-size:.93rem}.res dd{font:400 1.3rem/1.2 "Unbounded",sans-serif;letter-spacing:-.04em}
+.btn{width:100%;margin-top:20px;padding:17px;border:0;border-radius:12px;background:var(--noite);color:#fff;font:600 1.05rem/1.2 "Instrument Sans",sans-serif;cursor:pointer}
+.btn:hover{background:#33408a}
+.sim small{display:block;margin-top:12px;font-size:.88rem;line-height:1.45}
+.como{padding-block:76px;display:grid;gap:36px}
+.como h2,.duv h2{font-size:clamp(1.55rem,4.6vw,2.7rem);max-width:18ch}
+.linha{display:grid;gap:26px}
+.linha div{padding-left:22px;border-left:5px solid #ffcf33}
+.linha h3{font-size:1.15rem}
+.duv{background:var(--noite);color:#fff}.duv .c{display:grid;gap:30px;padding-block:72px}
+.duv :focus-visible{outline-color:#ffcf33}
+details{border-top:1px solid #6a75b5;padding-block:4px}details:last-child{border-bottom:1px solid #6a75b5}
+summary{padding-block:14px;font-weight:600;cursor:pointer}details p{padding-bottom:16px;color:#d9ddf5}
+@media(max-width:899px){.ceu{padding-bottom:400px}.sol{bottom:calc(150px + var(--n)*150px)}}
+@media(min-width:900px){.hero{grid-template-columns:1.25fr 1fr;align-items:start;padding-top:36px}.sim{justify-self:end;width:100%}.linha{grid-template-columns:repeat(4,1fr)}.duv .c{grid-template-columns:1fr 1.3fr}}
+</style>
+</head>
+<body>
+<main>
+<section class="ceu" id="ceu"><div class="sol" aria-hidden="true"></div>
+  <svg class="casa" viewBox="0 0 1200 210" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 130q200-60 420-20t420-10 360 10v100H0z" fill="#5f8f4e"/><path d="M0 165q300-40 640-8t560-6v59H0z" fill="#3f6d3b"/><path d="M430 178V108h300v70z" fill="#fff4e2"/><path d="M400 112 470 40h230l66 72z" fill="#b6502f"/><g fill="#22356f" stroke="#a9c3ff" stroke-width="2"><path d="m476 100 30-46h50l-16 46zM548 100l16-46h50l-2 46zM620 100l2-46h50l14 46z"/></g><path d="M470 128h44v50h-44zM600 128h70v28h-70z" fill="#22356f"/></svg>
+  <div class="c"><header class="topo"><span class="nome">Cerrado Solar</span><span>Goiânia e região</span></header>
+  <div class="hero"><h1>Quanto sol cabe na sua conta de luz?</h1>
+    <div class="sim"><label for="conta">Sua conta por mês <output id="v" for="conta"></output></label>
+      <input type="range" id="conta" min="150" max="2000" step="50" value="450">
+      <dl class="res"><div><dt>Placas no telhado</dt><dd id="pl"></dd></div><div><dt>Área aproximada</dt><dd id="ar"></dd></div><div><dt>Conta estimada depois</dt><dd id="dp"></dd></div><div><dt>Diferença em um ano</dt><dd id="an"></dd></div></dl>
+      <button class="btn" id="ir" type="button">Pedir visita técnica</button><small>Simulação ilustrativa. O valor real depende do telhado, do consumo e das regras da distribuidora.</small></div></div></div>
+</section>
+<section class="c como"><h2>Do telhado até a primeira conta menor</h2><div class="linha">
+  <div><h3>Visita</h3><p>Medimos o telhado e a sombra ao longo do dia.</p></div><div><h3>Projeto</h3><p>Você recebe o valor fechado e o prazo por escrito.</p></div><div><h3>Instalação</h3><p>Dois dias de obra, em média, para uma casa.</p></div><div><h3>Ligação</h3><p>Cuidamos do pedido na distribuidora com você.</p></div></div></section>
+<section class="duv"><div class="c"><h2>Antes de decidir</h2><div>
+  <details open><summary>E quando chove ou fica nublado?</summary><p>As placas geram menos, mas continuam gerando. O projeto considera a média do ano inteiro.</p></details>
+  <details><summary>Preciso trocar o telhado?</summary><p>Na maioria das casas, não. Se precisar de reforço, você fica sabendo na visita, antes de fechar.</p></details>
+  <details><summary>Quem faz a manutenção?</summary><p>A nossa equipe. A limpeza costuma ser feita uma ou duas vezes por ano.</p></details></div></div></section>
+</main>
+<script>
+const $=i=>document.getElementById(i),r=$('conta'),rs=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+function calc(){const c=+r.value,n=Math.max(3,Math.ceil(c/75)),dep=Math.max(80,c*.2);
+$('v').textContent=rs(c);$('pl').textContent=n;$('ar').textContent=Math.round(n*2.6)+' m²';$('dp').textContent=rs(dep);$('an').textContent=rs((c-dep)*12);
+$('ceu').style.setProperty('--n',(.18+.82*Math.sqrt((c-150)/1850)).toFixed(3))}
+r.addEventListener('input',calc);$('ir').addEventListener('click',()=>enviarExemplo(`Olá! Minha conta de luz é de ${rs(+r.value)} por mês.\nQuero agendar uma visita técnica.`));calc();
+</script>
+<script src="../../assets/exemplo.js?v=1"></script>
+</body>
+</html>

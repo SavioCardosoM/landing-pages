@@ -19,11 +19,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <!-- Ao mudar um CSS ou JS, aumente o ?v= para o navegador não usar a versão antiga -->
-  <link rel="stylesheet" href="assets/style.css?v=3">
+  <link rel="stylesheet" href="assets/style.css?v=4">
   <link rel="stylesheet" href="assets/cookie-consent.css?v=2">
   <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
-  <script src="assets/config.js?v=2" defer></script>
-  <script src="assets/gallery.js?v=2" defer></script>
+  <script src="assets/config.js?v=3" defer></script>
+  <script src="assets/gallery.js?v=3" defer></script>
   <script src="assets/cookie-consent.js?v=2" defer></script>
 </head>
 <body>
@@ -42,7 +42,7 @@
       <nav class="menu" aria-label="Principal">
         <a href="#projetos">Projetos</a>
         <a href="#servicos">Serviços</a>
-        <a class="menu__largo" href="#modelos">Modelos</a>
+        <a class="menu__largo" href="#exemplos">Exemplos</a>
         <a class="menu__extra" href="#sobre">Sobre</a>
         <a href="#contato">Contato</a>
       </nav>
@@ -125,59 +125,63 @@
       </div>
     </section>
 
-    <!-- ========== MODELOS ==========
-         Nome, preço e link de compra ficam em assets/config.js -->
-    <section class="modelos" id="modelos">
+    <!-- ========== EXEMPLOS DE INSPIRAÇÃO ========== -->
+    <section class="exemplos" id="exemplos">
       <div class="container">
         <div class="cabecalho">
-          <h2 class="titulo">Modelos</h2>
-          <p>Seis visuais diferentes para o mesmo serviço, com nomes e textos fictícios. O exemplo é de terapia, mas o visual se adapta a qualquer negócio.</p>
+          <h2 class="titulo">Cada negócio pede um site diferente</h2>
+          <p>Ideias para inspirar o seu, com marcas fictícias. Abra e mexa em cada uma. O seu site é desenhado do zero, a partir do que o seu cliente precisa fazer.</p>
         </div>
 
         <ul class="grade">
-          <li class="modelo" data-template="terapeuta-relacionamentos">
-            <a class="modelo__demo" href="templates/terapeuta-relacionamentos/index.html">
-              <img src="assets/img/modelo-terapeuta-relacionamentos.webp" alt="" width="960" height="600" loading="lazy">
-              <h3>Terapeuta de relacionamentos</h3>
+          <li class="exemplo">
+            <a class="exemplo__demo" href="exemplos/hamburgueria/">
+              <img src="assets/img/exemplo-hamburgueria.webp" alt="" width="1280" height="800" loading="lazy">
+              <h3>Hamburgueria</h3>
             </a>
-            <p>Acolhedor e natural</p>
+            <p>O cliente monta o burger, vê o preço e faz o pedido.</p>
           </li>
-          <li class="modelo" data-template="psicologa-vinculos-editorial">
-            <a class="modelo__demo" href="templates/psicologa-vinculos-editorial/index.html">
-              <img src="assets/img/modelo-psicologa-vinculos-editorial.webp" alt="" width="960" height="600" loading="lazy">
-              <h3>Ana Costa</h3>
+          <li class="exemplo">
+            <a class="exemplo__demo" href="exemplos/advocacia/">
+              <img src="assets/img/exemplo-advocacia.webp" alt="" width="1280" height="800" loading="lazy">
+              <h3>Advocacia</h3>
             </a>
-            <p>Editorial e refinado</p>
+            <p>A pessoa escolhe o que aconteceu e já sabe quais documentos separar.</p>
           </li>
-          <li class="modelo" data-template="terapia-relacoes-elegante">
-            <a class="modelo__demo" href="templates/terapia-relacoes-elegante/index.html">
-              <img src="assets/img/modelo-terapia-relacoes-elegante.webp" alt="" width="960" height="600" loading="lazy">
-              <h3>Clara Ribeiro</h3>
+          <li class="exemplo">
+            <a class="exemplo__demo" href="exemplos/dentista/">
+              <img src="assets/img/exemplo-dentista.webp" alt="" width="1280" height="800" loading="lazy">
+              <h3>Dentista</h3>
             </a>
-            <p>Elegante, em vinho e nude</p>
+            <p>O paciente toca no dente que incomoda e agenda a avaliação.</p>
           </li>
-          <li class="modelo" data-template="terapeuta-reconexao">
-            <a class="modelo__demo" href="templates/terapeuta-reconexao/index.html">
-              <img src="assets/img/modelo-terapeuta-reconexao.webp" alt="" width="960" height="600" loading="lazy">
-              <h3>Luísa Martins</h3>
+          <li class="exemplo">
+            <a class="exemplo__demo" href="exemplos/energia-solar/">
+              <img src="assets/img/exemplo-energia-solar.webp" alt="" width="1280" height="800" loading="lazy">
+              <h3>Energia solar</h3>
             </a>
-            <p>Humano, com cores quentes</p>
+            <p>O visitante arrasta o valor da conta de luz e o sol sobe junto.</p>
           </li>
-          <li class="modelo" data-template="espaco-relacional">
-            <a class="modelo__demo" href="templates/espaco-relacional/index.html">
-              <img src="assets/img/modelo-espaco-relacional.webp" alt="" width="960" height="600" loading="lazy">
-              <h3>Espaço Vínculo</h3>
+          <li class="exemplo">
+            <a class="exemplo__demo" href="exemplos/barbearia/">
+              <img src="assets/img/exemplo-barbearia.webp" alt="" width="1280" height="800" loading="lazy">
+              <h3>Barbearia</h3>
             </a>
-            <p>Contemporâneo e urbano</p>
+            <p>Serviço, dia e horário escolhidos sem precisar perguntar.</p>
           </li>
-          <li class="modelo" data-template="relacoes-conscientes">
-            <a class="modelo__demo" href="templates/relacoes-conscientes/index.html">
-              <img src="assets/img/modelo-relacoes-conscientes.webp" alt="" width="960" height="600" loading="lazy">
-              <h3>Beatriz Lima</h3>
+          <li class="exemplo">
+            <a class="exemplo__demo" href="exemplos/pet-shop/">
+              <img src="assets/img/exemplo-pet-shop.webp" alt="" width="1280" height="800" loading="lazy">
+              <h3>Pet shop</h3>
             </a>
-            <p>Minimalista e clínico</p>
+            <p>O cachorro cresce conforme o porte, e o preço acompanha.</p>
           </li>
         </ul>
+
+        <div class="exemplos__rodape">
+          <p>Seu ramo não está aqui? Melhor ainda: começamos do zero.</p>
+          <a class="botao botao--no-claro" href="orcamento/">Contar a minha ideia</a>
+        </div>
       </div>
     </section>
 
@@ -188,7 +192,7 @@
         <div class="sobre__texto">
           <p>Eu sou o Savio Cardoso, estudante de Ciência da Computação e desenvolvedor web. Crio landing pages e sites personalizados para apresentar a sua oferta com clareza e levar o visitante até o contato.</p>
           <p>Os projetos podem ser preparados para Google Ads, WhatsApp e rastreamento de conversões.</p>
-          <p class="sobre__licencas">O código dos modelos é aberto: <a class="link" href="LICENSE.md">licença do código</a>, <a class="link" href="DATA_LICENSE.md">dados fictícios</a> e <a class="link" href="ASSET_LICENSES.md">imagens</a>.</p>
+          <p class="sobre__licencas">O código deste portfólio é aberto: <a class="link" href="LICENSE.md">licença do código</a>, <a class="link" href="DATA_LICENSE.md">dados fictícios</a> e <a class="link" href="ASSET_LICENSES.md">imagens</a>.</p>
         </div>
       </div>
     </section>
