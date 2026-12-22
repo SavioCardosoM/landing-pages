@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedir orçamento | Savio Cardoso</title>
+<meta name="description" content="Conte o que você precisa e receba um orçamento de landing page ou site.">
+<meta name="theme-color" content="#111318">
+<meta property="og:title" content="Peça um orçamento | Savio Cardoso">
+<meta property="og:description" content="Conte o que você precisa e receba um orçamento de landing page ou site.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://saviocardoso.dev/orcamento/">
+<meta property="og:image" content="https://saviocardoso.dev/assets/img/og.png">
+<link rel="icon" href="../assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<script src="../assets/config.js?v=2"></script>
+<style>
+:root{--fundo:#111318;--campo:#1a1d25;--linha:#4a5366;--texto:#f1f3f7;--suave:#a9afbd;--azul:#3b5bfd;--foco:#8ea1ff;--erro:#ff9a8f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.6 "Inter",Arial,sans-serif}
+main{max-width:640px;margin:0 auto;padding:40px 20px 64px}
+.marca{display:inline-block}.marca img{display:block;height:44px;width:auto}
+h1,h2{font-family:"Space Grotesk",Arial,sans-serif;letter-spacing:-.03em}
+h1{font-size:clamp(1.8rem,6vw,2.5rem);line-height:1.15;margin:28px 0 12px;text-wrap:balance}
+.intro{color:var(--suave);margin:0 0 36px}
+section{border-top:1px solid #2a303c;padding:28px 0 8px}
+h2{font-size:1.2rem;margin:0 0 20px}
+.p{margin:0 0 24px;border:0;padding:0;min-width:0}
+.p>label:not(.op),legend{display:block;font-weight:600;margin-bottom:8px;padding:0}
+small{font-weight:400;color:var(--suave)}
+input[type=text],textarea{width:100%;font:inherit;color:inherit;background:var(--campo);border:1px solid var(--linha);border-radius:8px;padding:12px}
+textarea{min-height:92px;resize:vertical}
+.op{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}
+.op input{width:20px;height:20px;accent-color:var(--azul);flex:none;margin:0}
+:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.msg{color:var(--erro);margin:6px 0 0}
+[aria-invalid=true]{border-color:var(--erro)!important}
+button{width:100%;font:inherit;font-weight:700;background:var(--azul);color:#fff;border:0;border-radius:14px;padding:16px;cursor:pointer}
+button:hover{background:#fff;color:#111318}
+.nota{color:var(--suave);font-size:.93rem}
+a{color:var(--foco)}
+</style>
+</head>
+<body>
+<main>
+  <a class="marca" href="../"><img src="../assets/img/logo-horizontal-claro.svg" alt="Savio Cardoso, voltar ao portfólio" width="278" height="64"></a>
+  <h1>Conte o que você precisa no seu site</h1>
+  <p class="intro">Leva uns 3 minutos. No final, suas respostas abrem no WhatsApp e você só precisa tocar em enviar. Se não souber alguma, pode pular.</p>
+
+  <form id="f" novalidate>
+    <section>
+      <h2>Sobre você</h2>
+      <div class="p"><label for="nome">Seu nome</label><input type="text" id="nome" name="Nome" autocomplete="name" required></div>
+      <div class="p"><label for="neg">Nome do negócio e o que ele faz</label><input type="text" id="neg" name="Negócio" placeholder="Ex.: Barbearia do Zé, corte e barba" required></div>
+      <div class="p"><label for="cid">Cidade <small>(opcional)</small></label><input type="text" id="cid" name="Cidade"></div>
+      <div class="p"><label for="rede">Instagram ou site atual <small>(opcional)</small></label><input type="text" id="rede" name="Instagram ou site"></div>
+    </section>
+
+    <section>
+      <h2>Sobre o site</h2>
+      <fieldset class="p" data-n="Tipo"><legend>O que você procura?</legend>
+        <label class="op"><input type="radio" name="Tipo" value="Landing page (1 página)">Uma página só, direta ao ponto</label>
+        <label class="op"><input type="radio" name="Tipo" value="Site com várias páginas">Um site com várias páginas</label>
+        <label class="op"><input type="radio" name="Tipo" value="Ainda não sabe">Ainda não sei</label>
+      </fieldset>
+      <fieldset class="p" data-n="Objetivo"><legend>O que o site precisa fazer? <small>(pode marcar mais de um)</small></legend>
+        <label class="op"><input type="checkbox" name="Objetivo" value="Receber contatos no WhatsApp">Trazer clientes para o meu WhatsApp</label>
+        <label class="op"><input type="checkbox" name="Objetivo" value="Mostrar produtos ou serviços">Mostrar meus produtos ou serviços</label>
+        <label class="op"><input type="checkbox" name="Objetivo" value="Vender com pagamento no site">Vender com pagamento dentro do site</label>
+        <label class="op"><input type="checkbox" name="Objetivo" value="Agendar horários">Agendar horários</label>
+        <label class="op"><input type="checkbox" name="Objetivo" value="Apresentar a empresa">Apresentar a empresa</label>
+      </fieldset>
+      <div class="p"><label for="pag">Quais páginas ou partes não podem faltar? <small>(opcional)</small></label><textarea id="pag" name="Páginas ou partes" placeholder="Ex.: fotos dos trabalhos, preços, endereço com mapa"></textarea></div>
+      <div class="p"><label for="ref">Tem algum site que você gosta? <small>(opcional)</small></label><input type="text" id="ref" name="Referências" placeholder="Cole o link aqui"></div>
+    </section>
+
+    <section>
+      <h2>O que você já tem</h2>
+      <fieldset class="p" data-n="Já tem"><legend>Marque o que já está pronto</legend>
+        <label class="op"><input type="checkbox" name="Já tem" value="Logo">Logo</label>
+        <label class="op"><input type="checkbox" name="Já tem" value="Fotos">Fotos</label>
+        <label class="op"><input type="checkbox" name="Já tem" value="Textos">Textos</label>
+        <label class="op"><input type="checkbox" name="Já tem" value="Domínio">Domínio (o endereço, tipo minhaloja.com.br)</label>
+        <label class="op"><input type="checkbox" name="Já tem" value="Hospedagem">Hospedagem</label>
+      </fieldset>
+    </section>
+
+    <section>
+      <h2>Prazo e valor</h2>
+      <fieldset class="p" data-n="Prazo"><legend>Para quando você precisa?</legend>
+        <label class="op"><input type="radio" name="Prazo" value="Urgente, até 1 semana">Urgente, até 1 semana</label>
+        <label class="op"><input type="radio" name="Prazo" value="Até 1 mês">Até 1 mês</label>
+        <label class="op"><input type="radio" name="Prazo" value="Sem pressa">Sem pressa</label>
+      </fieldset>
+      <fieldset class="p" data-n="Investimento"><legend>Quanto pretende investir? <small>(opcional)</small></legend>
+        <label class="op"><input type="radio" name="Investimento" value="Cerca de R$ 500">Cerca de R$ 500</label>
+        <label class="op"><input type="radio" name="Investimento" value="De R$ 1.000 a R$ 2.000">De R$ 1.000 a R$ 2.000</label>
+        <label class="op"><input type="radio" name="Investimento" value="Mais de R$ 2.000">Mais de R$ 2.000</label>
+        <label class="op"><input type="radio" name="Investimento" value="Quer receber a proposta primeiro">Prefiro receber a proposta primeiro</label>
+      </fieldset>
+      <div class="p"><label for="obs">Quer contar mais alguma coisa? <small>(opcional)</small></label><textarea id="obs" name="Observações"></textarea></div>
+    </section>
+
+    <button type="submit">Enviar pelo WhatsApp</button>
+    <p class="nota">Esta página não guarda seus dados: as respostas vão só na mensagem do WhatsApp. Domínio e hospedagem são pagos à parte e ficam no seu nome. <a href="../privacidade.html">Política de privacidade</a>.</p>
+    <p class="nota" id="fim" role="status"></p>
+  </form>
+</main>
+<script>
+const WHATSAPP = window.PORTFOLIO_CONFIG.whatsappNumber; // troque em assets/config.js
+const f = document.getElementById('f');
+
+function montarMensagem() {
+  const dados = new FormData(f), linhas = ['Olá, Sávio! Quero um orçamento de site.', ''];
+  for (const nome of new Set(dados.keys())) {
+    const v = dados.getAll(nome).map(x => x.trim()).filter(Boolean).join(', ');
+    if (v) linhas.push(`*${nome}:* ${v}`);
+  }
+  return linhas.join('\n');
+}
+function validar() {
+  let primeiro;
+  f.querySelectorAll('[required]').forEach(c => {
+    document.getElementById(c.id + '-e')?.remove();
+    c.removeAttribute('aria-invalid'); c.removeAttribute('aria-describedby');
+    if (c.value.trim()) return;
+    const e = document.createElement('p');
+    e.className = 'msg'; e.id = c.id + '-e'; e.textContent = 'Preencha este campo para continuar.';
+    c.after(e); c.setAttribute('aria-invalid', 'true'); c.setAttribute('aria-describedby', e.id);
+    primeiro ??= c;
+  });
+  primeiro?.focus();
+  return !primeiro;
+}
+f.addEventListener('submit', ev => {
+  ev.preventDefault();
+  if (!validar()) return;
+  const link = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(montarMensagem())}`;
+  const a = document.createElement('a');
+  a.href = link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Toque aqui para abrir.';
+  document.getElementById('fim').replaceChildren('O WhatsApp não abriu? ', a);
+  window.open(link, '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
