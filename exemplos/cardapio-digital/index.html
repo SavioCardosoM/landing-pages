@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Asap:wght@400;600;700&family=Kavoon&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/exemplo.css?v=1">
+<link rel="stylesheet" href="../../assets/exemplo.css?v=2">
 <style>
 :root{--azul:#15349e;--verm:#cf1d1d;--papel:#fcfdfb;--tinta:#141b33;--cinza:#525a72;--linha:#c9d1e6;--carvao:#17120f}
 *{box-sizing:border-box;min-width:0}
@@ -36,7 +36,7 @@ h2+p{margin-top:8px;color:var(--cinza)}
 .item .v{grid-column:1;color:var(--verm);font-weight:700;font-size:1.1rem}
 .item svg{grid-column:1;width:190px;height:33px;margin:2px 0 6px -2px}
 .qt{grid-column:2;grid-row:1/9;display:flex;align-items:center}
-.qt button{width:44px;height:44px;border:2px solid var(--azul);border-radius:50%;background:none;color:var(--azul);font:700 1.5rem/1 Asap,Arial;cursor:pointer;display:grid;place-items:center;padding:0 0 3px}
+.qt button{flex:none;width:44px;height:44px;border:2px solid var(--azul);border-radius:50%;background:none;color:var(--azul);font:700 1.5rem/1 Asap,Arial;cursor:pointer;display:grid;place-items:center;padding:0 0 3px}
 .qt button:hover,.qt .mais.tem{background:var(--azul);color:#fff}
 .qt output{width:34px;text-align:center;font-weight:700;font-size:1.15rem}
 .qt .zero{visibility:hidden}
@@ -63,8 +63,8 @@ h2+p{margin-top:8px;color:var(--cinza)}
 .grelha{position:sticky;top:122px;margin-top:44px;border-radius:8px;overflow:hidden}
 .brasa{height:190px}.brasa::before{top:46px}.brasa::after{bottom:38px}#espetos svg{width:40px;height:184px}#espetos span{flex-basis:46px}
 .conta{padding:18px 20px 20px}.total{font-size:2.2rem}
-#lista{display:block;margin-bottom:12px}#lista li{display:flex;justify-content:space-between;gap:12px;padding-block:5px}
-.pratos{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}}
+#lista{display:block;margin-bottom:12px}#lista li{display:flex;justify-content:space-between;gap:12px;padding-block:5px}}
+@media(min-width:1180px){.pratos{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.novo{animation:none}}
 </style>
 </head>

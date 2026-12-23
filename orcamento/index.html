@@ -42,6 +42,10 @@ button{width:100%;font:inherit;font-weight:700;background:var(--azul);color:#fff
 button:hover{background:#fff;color:#111318}
 .nota{color:var(--suave);font-size:.93rem}
 a{color:var(--foco)}
+/* Monitores grandes: a página inteira cresce, em vez de ficar pequena no meio */
+@media (min-width: 1800px) and (min-height: 800px) { body { zoom: 1.2; } }
+@media (min-width: 2300px) and (min-height: 1000px) { body { zoom: 1.5; } }
+@media (min-width: 3200px) and (min-height: 1500px) { body { zoom: 2; } }
 </style>
 </head>
 <body>
