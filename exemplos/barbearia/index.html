@@ -3,84 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Barbearia Tesoura 9 | Exemplo de site para barbearia</title>
-<meta name="description" content="Exemplo de site para barbearia: o cliente escolhe serviço, dia e horário e confirma pelo WhatsApp.">
+<title>Tesoura 9 | Exemplo de site para barbearia</title>
+<meta name="description" content="Exemplo de site para barbearia: serviços, preços, fotos e escolha de profissional, dia e horário pelo WhatsApp.">
 <link rel="icon" href="../../assets/favicon.svg?v=2" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/exemplo.css?v=2">
+<link rel="stylesheet" href="../../assets/exemplo.css?v=3">
 <style>
-:root{--verde:#0f3d33;--verde2:#175346;--menta:#bfe3d0;--tomate:#e5432d;--branco:#f7fbf8}
-*{box-sizing:border-box}
-body{margin:0;background:var(--verde);color:var(--branco);font:400 17px/1.55 "Work Sans",Arial,sans-serif}
-h1,h2,h3,p,ul,fieldset{margin:0;padding:0;border:0}ul{list-style:none}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+h1,h2,h3,p,ul,ol,dl,dd,fieldset,figure{margin:0;padding:0;border:0}ul,ol{list-style:none}
+img{display:block;width:100%;object-fit:cover}
+button,input,select,textarea{font:inherit;color:inherit}
+:root{--preto:#120c09;--marrom:#22160f;--verm:#c62f1d;--claro:#f4f1ee;--txt:#d8cec7}
+body{margin:0;background:var(--preto);color:var(--claro);font:400 17px/1.55 "Work Sans",Arial,sans-serif}
 h1,h2,.nome{font-family:"Bungee",Impact,sans-serif;font-weight:400;line-height:1}
-.c{max-width:1140px;margin:auto;padding-inline:20px}
-:focus-visible{outline:3px solid var(--branco);outline-offset:3px}
-.poste{height:22px;background:repeating-linear-gradient(120deg,var(--tomate) 0 26px,var(--branco) 26px 52px,#2f6fb0 52px 78px,var(--branco) 78px 104px);background-size:120.09px 100%;animation:gira 7s linear infinite}
+.c{max-width:1200px;margin:auto;padding-inline:20px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.poste{height:14px;background:repeating-linear-gradient(120deg,var(--verm) 0 26px,#fff 26px 52px,#2f6fb0 52px 78px,#fff 78px 104px);background-size:120.09px 100%;animation:gira 7s linear infinite}
 @keyframes gira{to{background-position:120.09px 0}}
-.palco{display:grid;gap:34px;padding-block:34px 60px}
-.nome{font-size:1.1rem;color:var(--menta)}
-h1{margin-top:22px;font-size:clamp(2.7rem,12vw,6.2rem);letter-spacing:-.02em}
-h1 em{font-style:normal;color:var(--tomate);background:var(--branco);padding-inline:.12em;display:inline-block;white-space:nowrap}
-.palco .sub{max-width:28rem;margin-top:20px;font-size:1.08rem}
-.agenda{background:var(--branco);color:var(--verde);padding:24px;border-radius:6px}
-.agenda legend{padding:0;font-weight:600;margin-bottom:8px}
-.agenda fieldset+fieldset{margin-top:20px}
-.op{position:relative;display:block;cursor:pointer}
-.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.op span{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border:2px solid #b9cfc6;border-radius:4px}
-.op i{font-style:normal;white-space:nowrap}
-.op input:checked+span{border-color:var(--verde);background:var(--verde);color:#fff}
-.op input:focus-visible+span{outline:3px solid var(--tomate);outline-offset:2px}
-.op input:disabled+span{border-style:dashed;color:#6b827a;text-decoration:line-through}
-.lista{display:grid;gap:8px}.dias,.horas{display:grid;gap:8px}.dias{grid-template-columns:repeat(4,1fr)}.horas{grid-template-columns:repeat(3,1fr)}
-.dias span,.horas span{justify-content:center;text-align:center;padding-inline:4px}
-.btn{width:100%;margin-top:22px;padding:18px;border:0;border-radius:4px;background:var(--tomate);color:#fff;font:600 1.12rem/1.2 "Work Sans",sans-serif;cursor:pointer}
-.btn{background:#c93520}.btn:hover{background:var(--verde)}
-.quem{background:var(--menta);color:var(--verde);padding-block:60px}
-.quem h2,.vem h2{font-size:clamp(1.7rem,6vw,3.1rem)}
-.quem ul{display:grid;margin-top:30px}
-.quem li{display:grid;grid-template-columns:auto 1fr;gap:0 18px;align-items:center;padding-block:18px;border-top:2px solid var(--verde)}
-.quem svg{width:72px;height:72px;grid-row:1/3}
-.quem h3{font-size:1.25rem;line-height:1.2;align-self:end}.quem li p{align-self:start}
-.vem{display:grid;gap:18px;padding-block:60px}.vem p+p{margin-top:12px}
-@media(min-width:900px){h1{font-size:clamp(4rem,7.6vw,6.2rem)}.palco{grid-template-columns:1.2fr .8fr;gap:60px;align-items:center;padding-block:56px 84px}.quem ul{grid-template-columns:repeat(3,1fr);column-gap:36px}.vem{grid-template-columns:1fr 1fr}}
-@media(prefers-reduced-motion:reduce){.poste{animation:none}}
+.topo .c{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 28px;padding-block:14px}
+.nome{font-size:1.4rem}.topo nav{display:flex;gap:22px}.topo a{color:#fff;text-decoration:none;padding-block:10px}.topo a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{position:relative}.hero>img{height:300px;object-position:52% 60%}
+.hero .c{padding-block:28px 56px}
+h1{font-size:clamp(2.6rem,11.5vw,5.6rem);letter-spacing:-.02em}
+.hero p{max-width:27rem;margin-top:18px;font-size:1.1rem;color:var(--txt)}
+.btn{display:inline-block;margin-top:24px;padding:17px 28px;border:0;background:var(--verm);color:#fff;font-weight:600;text-decoration:none;cursor:pointer}.btn:hover{background:#fff;color:var(--preto)}
+h2{font-size:clamp(1.8rem,6vw,3.2rem)}
+.serv{display:grid;gap:32px;padding-block:64px}
+.serv img{height:100%;max-height:560px;object-position:50% 30%}
+.preco{margin-top:22px}.preco li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding-block:14px;border-bottom:1px solid #56453a}
+.preco b{font-weight:600;font-size:1.12rem}.preco span{color:var(--txt);grid-column:1}
+.marca{background:var(--claro);color:var(--preto)}.marca .c{display:grid;gap:32px;padding-block:64px}.marca :focus-visible{outline-color:#1a56c4}
+.marca p{margin-top:14px;max-width:26rem}
+legend{padding:0;font-weight:600;margin-bottom:8px}fieldset+fieldset{margin-top:22px}
+.ops{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}#dias{grid-template-columns:repeat(auto-fill,minmax(122px,1fr))}#dias span{white-space:nowrap}.ops.l{grid-template-columns:1fr}
+.op{position:relative;cursor:pointer}.op input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.op span{display:flex;justify-content:center;gap:10px;padding:12px 8px;border:2px solid #b9aca3;text-align:center;line-height:1.3}.ops.l span{justify-content:space-between;padding-inline:14px}
+.op input:checked+span{background:var(--preto);border-color:var(--preto);color:#fff}
+.op input:focus-visible+span{outline:3px solid #1a56c4;outline-offset:2px}
+.op input:disabled+span{border-style:dashed;color:#6e625b;text-decoration:line-through}
+.marca .btn{width:100%}.marca .btn:hover{background:var(--preto);color:#fff}
+.fotos{padding-block:64px}.fotos ul{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:26px}.fotos img{aspect-ratio:3/4}
+.fotos li:first-child{grid-column:1/-1}.fotos li:first-child img{aspect-ratio:3/2;object-position:50% 60%}
+.vem{background:var(--marrom)}.vem .c{display:grid;gap:28px;padding-block:60px}.vem dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px}.vem dt{font-weight:600}
+footer .c{padding-block:24px;color:var(--txt)}
+@media(min-width:900px){.hero{min-height:min(660px,calc(100vh - 120px));display:flex;align-items:center}.hero>img{position:absolute;inset:0;height:100%;object-position:50% 70%}.hero .c{position:relative;width:100%;padding-block:60px}.hero .cx{max-width:43%}h1{font-size:clamp(3.2rem,5.4vw,4.8rem)}
+.serv{grid-template-columns:.8fr 1.2fr;gap:64px;padding-block:88px;align-items:center}.marca .c{grid-template-columns:.8fr 1.2fr;gap:64px;padding-block:88px}
+.fotos ul{grid-template-columns:repeat(4,1fr)}.fotos li:first-child{grid-column:span 2;grid-row:span 2}.fotos li:first-child img{height:100%;aspect-ratio:auto}
+.vem .c{grid-template-columns:1fr 1.1fr;align-items:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body>
+<body data-zap="Fala! Queria tirar uma dúvida antes de marcar.">
 <div class="poste" aria-hidden="true"></div>
+<header class="topo"><div class="c"><span class="nome">Tesoura 9</span><nav aria-label="Menu"><a href="#precos">Preços</a><a href="#marcar">Marcar</a><a href="#onde">Onde fica</a></nav></div></header>
 <main>
-<section class="c palco">
-  <div><p class="nome">Barbearia Tesoura 9</p><h1>Sem fila. <em>Com hora.</em></h1><p class="sub">Escolha o serviço e o horário. Se atrasar mais de 10 minutos por nossa culpa, a barba sai de graça. Vila Nova, Goiânia.</p></div>
-  <form class="agenda" id="agenda">
-    <fieldset><legend>Serviço</legend><div class="lista">
-      <label class="op"><input type="radio" name="servico" value="Corte" data-p="45" checked><span><b>Corte</b><i>R$ 45</i></span></label>
-      <label class="op"><input type="radio" name="servico" value="Barba" data-p="35"><span><b>Barba com toalha quente</b><i>R$ 35</i></span></label>
-      <label class="op"><input type="radio" name="servico" value="Corte e barba" data-p="70"><span><b>Corte e barba</b><i>R$ 70</i></span></label></div></fieldset>
-    <fieldset><legend>Dia</legend><div class="dias" id="dias"></div></fieldset>
-    <fieldset><legend>Horário</legend><div class="horas" id="horas"></div></fieldset>
-    <button class="btn" id="ok"></button>
-  </form>
-</section>
-<section class="quem"><div class="c"><h2>Quem segura a tesoura</h2><ul>
-  <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#0f3d33"/><path d="M20 30q16-22 32 0v8H20z" fill="#e5432d"/><path d="M22 34h28v10q-14 24-28 0z" fill="#f2c39b"/><path d="M22 44q14 8 28 0-3 18-14 18T22 44z" fill="#5a2a16"/></svg><h3>Nando</h3><p>Degradê e navalhado</p></li>
-  <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#0f3d33"/><path d="M22 28h28v16q-14 24-28 0z" fill="#8a5434"/><path d="M18 32q2-20 18-20t18 20q-8-8-18-8t-18 8z" fill="#111"/></svg><h3>Tião</h3><p>Corte clássico na tesoura</p></li>
-  <li><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#0f3d33"/><path d="M16 50V32q0-20 20-20t20 20v18z" fill="#2f6fb0"/><path d="M23 28h26v14q-13 22-26 0z" fill="#e2a77c"/></svg><h3>Jô</h3><p>Cachos e crespos</p></li></ul></div></section>
-<section class="c vem"><h2>Terça a sábado, das 9h às 20h</h2><div><p>Rua 200, 45, Vila Nova. Estacionamento na porta para quatro carros.</p><p>Criança a partir de 3 anos é bem-vinda, e o corte infantil custa R$ 35.</p></div></section>
-</main>
+<section class="hero"><img src="../../assets/img/fotos/barba-capa.webp" alt="Cadeira de barbeiro vermelha em um salão de madeira" ><div class="c"><div class="cx"><h1>Sua cadeira está livre</h1><p>Barbearia na Vila Nova, em Goiânia. Escolha o serviço, o profissional e o horário, e chegue na hora de sentar.</p><a class="btn" href="#marcar">Escolher horário</a></div></div></section>
+<section class="c serv" id="precos"><img src="../../assets/img/fotos/barba-tesoura.webp" alt="Barbeiro aparando a barba com tesoura" loading="lazy"><div><h2>Serviços e preços</h2><ul class="preco">
+<li><b>Corte</b><b>R$ 45</b><span>Máquina ou tesoura, com lavagem. 40 minutos.</span></li><li><b>Barba com toalha quente</b><b>R$ 35</b><span>Navalha, óleo e balm. 30 minutos.</span></li><li><b>Corte e barba</b><b>R$ 70</b><span>Uma hora na cadeira.</span></li><li><b>Pezinho</b><b>R$ 15</b><span>Grátis até 10 dias depois do corte.</span></li><li><b>Corte infantil</b><b>R$ 35</b><span>A partir de 3 anos.</span></li></ul></div></section>
+<section class="marca" id="marcar"><div class="c"><div><h2>Marque em um minuto</h2><p>O pedido chega no nosso WhatsApp e a gente confirma por lá. Precisa mudar? É só avisar até duas horas antes.</p></div>
+<form id="agenda"><fieldset><legend>Serviço</legend><div class="ops l"><label class="op"><input type="radio" name="servico" value="Corte (R$ 45)" checked><span><b>Corte</b>R$ 45</span></label><label class="op"><input type="radio" name="servico" value="Barba (R$ 35)"><span><b>Barba com toalha quente</b>R$ 35</span></label><label class="op"><input type="radio" name="servico" value="Corte e barba (R$ 70)"><span><b>Corte e barba</b>R$ 70</span></label></div></fieldset>
+<fieldset><legend>Com quem</legend><div class="ops"><label class="op"><input type="radio" name="quem" value="Quem estiver livre" checked><span>Tanto faz</span></label><label class="op"><input type="radio" name="quem" value="Nando"><span>Nando</span></label><label class="op"><input type="radio" name="quem" value="Tião"><span>Tião</span></label><label class="op"><input type="radio" name="quem" value="Jô"><span>Jô</span></label></div></fieldset>
+<fieldset><legend>Dia</legend><div class="ops" id="dias"></div></fieldset><fieldset><legend>Horário</legend><div class="ops" id="horas"></div></fieldset><button class="btn" id="ok"></button></form></div></section>
+<section class="c fotos"><h2>Um dia na barbearia</h2><ul><li><img src="../../assets/img/fotos/barba-salao.webp" alt="Fileira de cadeiras do salão" loading="lazy"></li><li><img src="../../assets/img/fotos/barba-maquina.webp" alt="Acabamento com máquina" loading="lazy"></li><li><img src="../../assets/img/fotos/barba-corte.webp" alt="Barbeiro cortando cabelo" loading="lazy"></li><li><img src="../../assets/img/fotos/barba-pente.webp" alt="Corte com pente e tesoura" loading="lazy"></li><li><img src="../../assets/img/fotos/barba-spray.webp" alt="Finalização do corte" loading="lazy"></li></ul></section>
+<section class="vem" id="onde"><div class="c"><h2>Terça a sábado, das 9h às 20h</h2><dl><dt>Endereço</dt><dd>Rua 200, 45, Vila Nova, Goiânia</dd><dt>Carro</dt><dd>Quatro vagas na porta</dd><dt>Pagamento</dt><dd>Pix, cartão ou dinheiro</dd></dl></div></section>
+</main><footer><div class="c">Barbearia Tesoura 9</div></footer>
 <script>
-const f=document.getElementById('agenda'),D=[['Ter',[1,4]],['Qua',[0,2]],['Qui',[3,4,5]],['Sáb',[0,1,2,4]]],H=['9h','10h30','14h','16h','17h30','19h'];
-document.getElementById('dias').innerHTML=D.map((d,i)=>`<label class="op"><input type="radio" name="dia" value="${d[0]}" data-i="${i}" ${i?'':'checked'}><span>${d[0]}</span></label>`).join('');
-function horas(){const oc=D[+f.querySelector('[name=dia]:checked').dataset.i][1];const p=H.findIndex((_,i)=>!oc.includes(i));
-document.getElementById('horas').innerHTML=H.map((h,i)=>`<label class="op"><input type="radio" name="hora" value="${h}" ${oc.includes(i)?'disabled':''} ${i===p?'checked':''}><span>${h}</span></label>`).join('');rotulo()}
-function rotulo(){const d=new FormData(f);document.getElementById('ok').textContent=`Reservar ${d.get('dia').toLowerCase()}, ${d.get('hora')}`}
-f.addEventListener('change',e=>e.target.name==='dia'?horas():rotulo());
-f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);enviarExemplo(`Fala! Quero reservar:\n${d.get('servico')} (R$ ${f.querySelector('[name=servico]:checked').dataset.p})\n${d.get('dia')}, às ${d.get('hora')}`)});
+const f = document.getElementById('agenda'), H = ['9h', '10h30', '14h', '16h', '17h30', '19h'], dias = [];
+for (let i = 1, d = new Date(); dias.length < 5; i++) {
+  const x = new Date(d.getFullYear(), d.getMonth(), d.getDate() + i);
+  const feriado = ['25/12', '1/1'].includes(x.getDate() + '/' + (x.getMonth() + 1));
+  if (x.getDay() > 1 && !feriado) dias.push(x);
+}
+const nome = d => d.toLocaleDateString('pt-BR', { weekday: 'short' }).replace('.', '') + ', ' + d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
+document.getElementById('dias').innerHTML = dias.map((d, i) => `<label class="op"><input type="radio" name="dia" value="${nome(d)}" data-i="${i}" ${i ? '' : 'checked'}><span>${nome(d)}</span></label>`).join('');
+function horas() {
+  const k = +f.querySelector('[name=dia]:checked').dataset.i, cheio = i => (i * 5 + k * 3) % 7 < 2, p = H.findIndex((_, i) => !cheio(i));
+  document.getElementById('horas').innerHTML = H.map((h, i) => `<label class="op"><input type="radio" name="hora" value="${h}" ${cheio(i) ? 'disabled' : ''} ${i === p ? 'checked' : ''}><span>${h}</span></label>`).join('');
+  rotulo();
+}
+function rotulo() { const d = new FormData(f); document.getElementById('ok').textContent = `Pedir ${d.get('dia')}, às ${d.get('hora')}`; }
+f.addEventListener('change', e => e.target.name === 'dia' ? horas() : rotulo());
+f.addEventListener('submit', e => { e.preventDefault(); const d = new FormData(f); enviarExemplo(`Fala! Quero marcar:\n${d.get('servico')}\nCom: ${d.get('quem')}\n${d.get('dia')}, às ${d.get('hora')}`); });
 horas();
 </script>
-<script src="../../assets/exemplo.js?v=1"></script>
+<script src="../../assets/exemplo.js?v=2"></script>
 </body>
 </html>

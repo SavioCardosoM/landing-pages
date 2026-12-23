@@ -26,6 +26,16 @@
     if (botao) window.enviarExemplo(botao.dataset.msg);
   });
 
+  if (document.body.dataset.zap) {
+    const zap = document.createElement("button");
+    zap.type = "button";
+    zap.className = "zap";
+    zap.dataset.msg = document.body.dataset.zap;
+    zap.setAttribute("aria-label", "Chamar no WhatsApp");
+    zap.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3.6 20.4l1.2-4.3a8.6 8.6 0 1 1 3.2 3.1z"/><path d="M9 8.2c-.6 3 2.600 6.800 6.200 7l.9-1.700-2-1.200-1 .9c-1-.4-1.900-1.300-2.300-2.300l.9-1-1-2z" fill="currentColor" stroke="none"/></svg>';
+    document.body.append(zap);
+  }
+
   const legal = document.createElement("div");
   legal.className = "exemplo-legal";
   legal.innerHTML = `<a href="${url("privacidade.html")}">Privacidade</a><a href="${url("termos.html")}">Termos</a><button type="button" data-open-cookie-settings>Cookies</button>`;

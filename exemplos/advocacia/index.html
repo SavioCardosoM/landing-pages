@@ -9,56 +9,47 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/exemplo.css?v=2">
+<link rel="stylesheet" href="../../assets/exemplo.css?v=3">
 <style>
-:root{--tinta:#152238;--cinza:#4d586b;--marca:#fff07a;--linha:#cfd5df;--fundo:#fff}
-*{box-sizing:border-box}
-body{margin:0;background:var(--fundo);color:var(--tinta);font:400 17px/1.65 "Public Sans",Arial,sans-serif}
-h1,h2,h3,p,ul,ol{margin:0;padding:0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+h1,h2,h3,p,ul,ol,dl,dd,fieldset,figure{margin:0;padding:0;border:0}ul,ol{list-style:none}
+img{display:block;width:100%;object-fit:cover}
+button,input,select,textarea{font:inherit;color:inherit}
+:root{--tinta:#152238;--cinza:#4d586b;--marca:#fff07a;--linha:#cfd5df}
+body{margin:0;background:#fff;color:var(--tinta);font:400 17px/1.65 "Public Sans",Arial,sans-serif}
 h1,h2,.op,.nome{font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.015em}
-.c{max-width:1040px;margin:auto;padding-inline:22px}
-:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
-mark{background:linear-gradient(transparent 12%,var(--marca) 12% 88%,transparent 88%);color:inherit;padding-inline:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;padding-block:26px}
-.nome{font-size:1.45rem}.topo span{color:var(--cinza);font-size:.95rem}
-.abre{padding-block:clamp(44px,9vw,104px) clamp(36px,6vw,64px)}
-h1{font-size:clamp(2.35rem,7.2vw,4.9rem);line-height:1.08;max-width:17ch;text-wrap:balance}
-.abre p{max-width:36rem;margin-top:26px;font-size:1.13rem;color:var(--cinza)}
-.sit{display:grid;border-top:1px solid var(--tinta)}
-.sit .ops{display:grid;align-content:start}
-.sit button.op{display:block;width:100%;font-family:"Newsreader",Georgia,serif;padding:17px 0;border:0;border-bottom:1px solid var(--linha);background:none;color:var(--cinza);font-size:1.4rem;line-height:1.25;text-align:left;cursor:pointer}
-.sit button.op:hover{color:var(--tinta)}
-.sit button.op[aria-pressed=true]{color:var(--tinta)}
-.sit button.op[aria-pressed=true] span{background:linear-gradient(transparent 12%,var(--marca) 12% 88%,transparent 88%)}
-.folha{padding-block:28px 40px}
-.folha h2{font-size:1.75rem;line-height:1.2}
-.folha>p{margin-top:12px;color:var(--cinza)}
-.folha h3{margin:24px 0 6px;font-size:1rem}
-.folha li{margin-left:1.2em;padding-block:3px}
-.btn{display:inline-block;margin-top:26px;padding:16px 26px;border:0;background:var(--tinta);color:#fff;font:600 1rem/1.2 "Public Sans",sans-serif;cursor:pointer}
-.btn:hover{background:#2c426b}
-.passos{padding-block:clamp(52px,9vw,96px)}
-.passos h2,.quem h2{font-size:clamp(1.9rem,5vw,3rem);line-height:1.12;max-width:20ch}
-.passos ol{list-style:none;display:grid;gap:26px;margin-top:34px}
-.passos li h3{font-size:1.1rem}.passos li p{color:var(--cinza)}
-.quem{background:#eef1f6}.quem .c{display:grid;gap:26px;padding-block:clamp(48px,8vw,84px)}
-.quem .p+.p{margin-top:16px}
-footer{padding-block:26px;font-size:.92rem;color:var(--cinza)}
-@media(min-width:820px){.sit{grid-template-columns:1fr 1.15fr}.sit .ops{border-right:1px solid var(--linha);padding-right:40px}.folha{padding:34px 0 48px 48px}
-.passos ol{grid-template-columns:repeat(3,1fr);gap:44px}.quem .c{grid-template-columns:1fr 1.15fr;column-gap:64px}}
+.c{max-width:1140px;margin:auto;padding-inline:22px}
+:focus-visible{outline:3px solid #2a5bd7;outline-offset:3px}
+mark{background:var(--marca);color:inherit;padding-inline:.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.topo .c{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2px 28px;padding-block:14px}
+.nome{font-size:1.5rem}.topo nav{display:flex;gap:22px}.topo a{color:var(--tinta);text-decoration:none;padding-block:10px}.topo a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{background:var(--tinta);color:#fff;display:grid}.hero img{height:270px;object-position:50% 30%}.hero div{padding:44px 22px 48px}
+h1{font-size:clamp(2.4rem,8.4vw,4.4rem);line-height:1.08}h1 mark{color:var(--tinta)}.hero p{max-width:30rem;margin-top:20px;font-size:1.1rem;color:#dbe1ec}
+h2{font-size:clamp(1.95rem,5.2vw,3rem);line-height:1.12}
+.btn{display:inline-block;margin-top:26px;padding:16px 26px;border:0;background:var(--tinta);color:#fff;font-weight:600;text-decoration:none;cursor:pointer}.btn:hover{background:#34508a}.hero .btn{background:#fff;color:var(--tinta)}.hero .btn:hover{background:var(--marca)}
+.caso{padding-block:72px}.sit{display:grid;border-top:1px solid var(--tinta);margin-top:28px}
+.sit button.op{display:block;width:100%;padding:17px 0;border:0;border-bottom:1px solid var(--linha);background:none;color:var(--cinza);font-family:"Newsreader",Georgia,serif;font-size:1.4rem;line-height:1.25;text-align:left;cursor:pointer}
+.sit button.op:hover,.sit button.op[aria-pressed=true]{color:var(--tinta)}.sit button.op[aria-pressed=true] span{background:var(--marca)}
+.folha{padding-block:28px 8px}.folha h2{font-size:1.75rem}.folha>p{margin-top:12px;color:var(--cinza)}.folha h3{margin:24px 0 6px;font-size:1rem}.folha ul{list-style:disc}.folha li{margin-left:1.2em;padding-block:3px}
+.passos{background:#eef1f6}.passos .c{padding-block:72px}.passos ol{display:grid;gap:26px;margin-top:30px}.passos h3{font-size:1.12rem}.passos li p{color:var(--cinza)}
+.quem{display:grid;gap:32px;padding-block:76px}.quem img{aspect-ratio:3/2}.quem p{margin-top:16px}
+.duv{padding-bottom:72px}.duv details{border-top:1px solid var(--linha)}.duv details:last-child{border-bottom:1px solid var(--linha)}.duv summary{padding-block:16px;font-weight:600;cursor:pointer}.duv details p{padding-bottom:18px;max-width:46rem;color:var(--cinza)}.duv h2{margin-bottom:22px}
+footer{background:var(--tinta);color:#fff}footer .c{display:grid;gap:18px;padding-block:36px}footer small{color:#c3ccdc;font-size:.92rem}
+@media(min-width:860px){.hero{grid-template-columns:1fr 1fr;min-height:min(620px,calc(100vh - 110px))}.hero img{height:100%;order:2}.hero div{align-self:center;padding:56px 56px 56px max(22px,calc(50vw - 548px))}h1{font-size:clamp(2.8rem,4.6vw,4.3rem)}
+.sit{grid-template-columns:1fr 1.15fr}.sit .ops{border-right:1px solid var(--linha);padding-right:40px}.folha{padding:34px 0 8px 48px}.passos ol{grid-template-columns:repeat(3,1fr);gap:44px}.quem{grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}footer .c{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body>
-<header class="c topo"><span class="nome">Teles & Moura Advocacia</span><span>Direito do trabalho, Goiânia. OAB/GO 00.000 (fictícia)</span></header>
-<main class="c">
-  <section class="abre"><h1>Saiu do emprego e a conta <mark>não parece certa?</mark></h1>
-  <p>Escolha abaixo o que aconteceu. Você vê o que costuma ser analisado e quais papéis separar antes de falar com a gente.</p></section>
-  <section class="sit" aria-label="Escolha a sua situação"><div class="ops" id="ops"></div><div class="folha" id="folha" aria-live="polite"></div></section>
-  <section class="passos"><h2>O que acontece depois que você escreve</h2>
-    <ol><li><h3>Leitura do caso</h3><p>Um dos dois advogados lê o seu relato e pede os documentos que faltarem.</p></li><li><h3>Conversa</h3><p>Por vídeo ou no escritório. Você entende as opções, os riscos e os custos.</p></li><li><h3>Decisão sua</h3><p>Nada começa sem contrato assinado. Se não houver o que fazer, dizemos isso.</p></li></ol></section>
-</main>
-<section class="quem"><div class="c"><h2>Quem vai ler o seu caso</h2><div><p class="p"><b>Marina Teles</b> atende trabalhadores em rescisão e vínculo sem registro.</p><p class="p"><b>Caio Moura</b> cuida de horas extras, adicionais e acidentes de trabalho.</p><p class="p">Atendimento de segunda a sexta, das 9h às 18h, no Setor Oeste.</p></div></div></section>
-<footer class="c">Conteúdo informativo. Cada caso depende de análise individual.</footer>
+<body data-zap="Olá! Gostaria de falar com o escritório.">
+<header class="topo"><div class="c"><span class="nome">Teles & Moura Advocacia</span><nav aria-label="Menu"><a href="#caso">Seu caso</a><a href="#escritorio">Escritório</a><a href="#duvidas">Dúvidas</a></nav></div></header>
+<main>
+<section class="hero"><img src="../../assets/img/fotos/adv-reuniao.webp" alt="Reunião com documentos sobre a mesa" ><div><h1>Saiu do emprego e a conta <mark>não parece certa?</mark></h1><p>Escritório de direito do trabalho em Goiânia. Veja o que costuma ser analisado e quais papéis separar antes de falar com a gente.</p><a class="btn" href="#caso">Ver o meu caso</a></div></section>
+<section class="c caso" id="caso"><h2>O que aconteceu com você?</h2><div class="sit"><div class="ops" id="ops"></div><div class="folha" id="folha" aria-live="polite"></div></div></section>
+<section class="passos"><div class="c"><h2>Depois que você escreve</h2><ol><li><h3>Leitura do caso</h3><p>Um dos dois advogados lê o seu relato e pede os documentos que faltarem.</p></li><li><h3>Conversa</h3><p>Por vídeo ou no escritório. Você entende as opções, os riscos e os custos.</p></li><li><h3>Decisão sua</h3><p>Nada começa sem contrato assinado. Se não houver o que fazer, dizemos isso.</p></li></ol></div></section>
+<section class="c quem" id="escritorio"><img src="../../assets/img/fotos/adv-conversa.webp" alt="Conversa em uma sala com janela grande" loading="lazy"><div><h2>Quem vai ler o seu caso</h2><p><b>Marina Teles</b> atende trabalhadores em rescisão e vínculo sem registro.</p><p><b>Caio Moura</b> cuida de horas extras, adicionais e acidentes de trabalho.</p><p>Quem começa o atendimento com você vai até o fim dele.</p></div></section>
+<section class="c duv" id="duvidas"><h2>Perguntas comuns</h2><details open><summary>Preciso ir até o escritório?</summary><p>Não. A conversa pode ser por vídeo, e os documentos podem ser enviados em foto ou PDF.</p></details><details><summary>Quanto custa a primeira conversa?</summary><p>O valor é informado antes de marcar, por escrito.</p></details><details><summary>Existe prazo para reclamar?</summary><p>Em geral, até dois anos depois do fim do contrato, olhando para os últimos cinco anos. Cada caso precisa ser conferido.</p></details></section>
+</main><footer><div class="c"><p>Teles & Moura Advocacia<br>OAB/GO 00.000 (fictícia)</p><p>Rua 00, 300, Setor Oeste, Goiânia<br>Segunda a sexta, das 9h às 18h</p><small>Conteúdo informativo. Cada caso depende de análise individual.</small></div></footer>
 <script>
 const S=[
 ['Fui demitido sem justa causa','Conferimos se as verbas da rescisão batem com o seu tempo de casa e o seu salário.',['Termo de rescisão','Três últimos holerites','Extrato do FGTS','Carteira de trabalho']],
@@ -71,6 +62,6 @@ function ver(i){const[t,d,l]=S[i];ops.querySelectorAll('button').forEach((b,k)=>
 folha.innerHTML=`<h2>${t}</h2><p>${d}</p><h3>Separe, se tiver:</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn" type="button" data-msg="Olá! Minha situação é: ${t.toLowerCase()}. Gostaria de conversar com o escritório.">Contar o meu caso</button>`}
 ops.addEventListener('click',e=>{const b=e.target.closest('button');if(b)ver(+b.dataset.i)});ver(0);
 </script>
-<script src="../../assets/exemplo.js?v=1"></script>
+<script src="../../assets/exemplo.js?v=2"></script>
 </body>
 </html>
