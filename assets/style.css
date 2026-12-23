@@ -131,6 +131,7 @@ a { color: inherit; }
 /* ---------- Telas maiores ---------- */
 @media (min-width: 600px) {
   .grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exemplo--largo { grid-column: 1 / -1; }
 }
 @media (min-width: 768px) {
   .inicio__apoio { grid-template-columns: 1fr auto; align-items: end; }
@@ -140,6 +141,16 @@ a { color: inherit; }
   .cabecalho { grid-template-columns: 1fr auto; align-items: end; }
   .contato__grade { grid-template-columns: 1.6fr 1fr; align-items: end; }
   .rodape__links { margin-left: auto; }
+  .servicos__rodape p { max-width: 38rem; }
+  /* O link vira o próprio grid para a imagem inteira ficar ao lado do texto */
+  .exemplo--largo { display: grid; grid-template-columns: 1.45fr 1fr; grid-template-rows: 1fr auto auto 1fr; column-gap: clamp(1.25rem, 3vw, 2.5rem); }
+  .exemplo--largo .exemplo__demo { display: contents; }
+  .exemplo--largo img { grid-row: 1 / -1; height: auto; }
+  .exemplo--largo h3 { grid-area: 2 / 2; margin-top: 0; font-size: 2rem; }
+  .exemplo--largo p { grid-area: 3 / 2; }
+}
+@media (min-width: 1000px) {
+  .servicos__grade { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(2rem, 4vw, 4rem); }
 }
 @media (max-width: 359px) {
   .menu__largo { display: none; }

@@ -6,10 +6,11 @@ Site de apresentação em HTML, CSS e JavaScript puro, publicado em https://savi
 
 - **Página inicial:** projeto da loja [Nuance](https://uzenuance.com.br), serviços com preços e exemplos de inspiração.
 - **Formulário de orçamento** (`orcamento/`): monta a mensagem e abre o WhatsApp. Não guarda dados.
-- **Exemplos** (`exemplos/`): seis páginas com marcas fictícias, cada uma com visual e interação próprios.
+- **Exemplos** (`exemplos/`): sete páginas com marcas fictícias, cada uma com visual e interação próprios.
 
 | Exemplo | Interação |
 |---|---|
+| Cardápio digital | colocar itens na grelha e ver o total |
 | Hamburgueria | montar o burger e ver o preço |
 | Advocacia | escolher a situação e ver os documentos |
 | Dentista | tocar no dente que incomoda |
