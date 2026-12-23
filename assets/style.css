@@ -88,8 +88,10 @@ a { color: inherit; }
 .servicos { padding-top: var(--espaco); }
 .servicos__grade { display: grid; gap: 3.5rem clamp(2rem, 7vw, 6rem); margin-top: clamp(2rem, 4vw, 3.5rem); }
 .servico h3 { font-size: 1.375rem; line-height: 1.25; }
-.servico__preco { margin-block: 0.5rem 1rem; color: var(--escuro); font-family: var(--fonte-titulo); font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; }
-.servico__preco span { color: var(--cinza); font-family: var(--fonte-texto); font-size: 1.0625rem; font-weight: 400; letter-spacing: 0; }
+.servico__preco { margin-block: 0.5rem 1rem; color: var(--escuro); font-family: var(--fonte-titulo); font-size: clamp(3rem, 5vw, 4rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1; white-space: nowrap; }
+.servico__preco small { font-size: 0.45em; letter-spacing: -0.01em; }
+.servico__preco .centavos { vertical-align: 0.85em; }
+.servico__preco span { display: block; margin-bottom: 0.375rem; line-height: 1.4; color: var(--cinza); font-family: var(--fonte-texto); font-size: 1.0625rem; font-weight: 400; letter-spacing: 0; }
 .servico .lista { margin-top: 1.5rem; }
 .servicos__rodape { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; margin-top: 2.5rem; }
 
